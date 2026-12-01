@@ -1,0 +1,51 @@
+O CPC SUBIU 4% NOS NÚMEROS OFICIAIS. NO FUNIL DE MUITA EMPRESA, TRIPLICOU.
+
+A Alphabet reportou alta de 4% no custo por clique da busca. Anunciantes reais relatam custo triplicado ou pior. Nesta edição, o que está por trás dessa distância — e mais duas mudanças da semana que afetam como você mede desempenho e aparece na busca e em lives.
+
+---
+
+Toda vez que uma big tech divulga resultado trimestral, a mídia repete o mesmo número: o custo por clique (CPC) médio subiu um pouco, a receita de busca cresceu, está tudo sob controle. Mas "em média" é a parte traiçoeira dessa frase — e o relatório mais recente da Alphabet, lido ao lado do que anunciantes reais estão sentindo no bolso, mostra por quê.
+
+O NÚMERO OFICIAL E O NÚMERO QUE NINGUÉM REPORTA
+
+No balanço do terceiro trimestre de 2026, a Alphabet informou que o CPC da busca subiu 4% em relação ao ano anterior — a mesma taxa acumulada nos nove primeiros meses do ano. É um número confortável, dentro do esperado, do tipo que não assusta investidor. Mas a média de uma empresa do tamanho do Google é feita de milhões de leilões de palavra-chave diferentes, e a média esconde variação enorme entre eles.
+
+Foi isso que o colunista Greg Jarboe trouxe à tona no Search Engine Journal, citando reportagem do New York Times: Max Anderson, CEO da plataforma de buscas OnlyFinder, calcula que seu custo de busca triplicou ou quadruplicou em três anos — com os próprios anúncios aparecendo abaixo das Visões Geradas por IA nos resultados, ou simplesmente não aparecendo. Marshall Evans, que compra mídia para pequenos negócios há mais de uma década, foi mais longe: cortou o investimento de um cliente de US$ 2.000 para US$ 500 por mês e redirecionou parte da verba para Bing, Reddit e Nextdoor.
+
+A receita de "Busca e Outros" da Alphabet também deu um sinal que passou quase despercebido: caiu, pela primeira vez, para menos de 50% do faturamento total do grupo (49,7%), crescendo apenas 12% no trimestre — abaixo dos 19% do primeiro trimestre e dos 17% do segundo. A empresa segue grande e lucrativa, mas a desaceleração é real, e coincide com o período em que respostas geradas por IA passaram a ocupar mais espaço na página de resultados.
+
+O QUE ISSO SIGNIFICA PARA QUEM INVESTE EM MARKETING
+
+Se o seu CPC subiu mais que os 4% declarados pela Alphabet, você não está sozinho — e a causa mais provável não é um erro de configuração, é a dependência de um conjunto pequeno de palavras-chave de alta intenção, cada vez mais disputadas e cada vez mais deslocadas pelas Visões Geradas por IA. Vale revisar lances por posição real na página (não apenas por custo médio), testar uma fatia de orçamento em canais alternativos como Bing, Reddit ou Nextdoor, e medir o retorno de cada canal antes de decidir realocar verba de forma permanente.
+
+A BUSCA TAMBÉM FICOU MAIS FÁCIL DE AUDITAR — EM OUTRA FRENTE
+
+Enquanto o custo da busca tradicional fica mais difícil de prever, medir o desempenho dela ficou um pouco mais fácil. Segundo reportagem de Matt G. Southern no Search Engine Journal, o Google Search Console passou a mostrar separadamente os cliques e a taxa de cliques (CTR) que vêm das Visões Geradas por IA e do Modo IA — até então misturados aos resultados tradicionais no relatório de desempenho. A novidade inclui "grupos de consultas por IA", que agrupam por tema o que as pessoas pesquisaram quando o site apareceu em um recurso de IA, e uma "parcela de impressões de IA" dividida em cinco faixas, de 0–20% a 80–100%, para grupos com mais de 100 impressões. Segundo o próprio Google, metade dos sites com impressões diárias em recursos de IA já registra CTR maior ali do que na busca tradicional como um todo.
+
+Na prática, pela primeira vez dá para comparar lado a lado o desempenho do site nas Visões Geradas por IA contra a busca tradicional, sem depender só de impressões brutas. Vale acompanhar o relatório de Insights nas próximas semanas e usar os grupos de consultas para identificar quais temas já geram clique via IA — e quais ainda precisam de reforço editorial para aparecer ali.
+
+A IA TAMBÉM CHEGOU DENTRO DA LIVE
+
+A terceira mudança da semana é sobre consumo, não sobre mensuração. Segundo reportagem de Andrew Hutchinson na Social Media Today, o YouTube começou a levar o Ask YouTube — seu chatbot de IA voltado ao espectador — para dentro de transmissões ao vivo selecionadas. A novidade permite perguntar sobre o que está sendo exibido e receber respostas guiadas sem sair da tela de reprodução; em publicação no X, o CEO Neal Mohan resumiu que agora dá para "perguntar sobre o que está acontecendo na tela, ou se aprofundar em um tema sem pausar a transmissão". O recurso chega depois de o Ask YouTube já ter sido ampliado para buscas de compras em setembro, e do Ask Studio — a versão do assistente voltada a criadores — ter ganhado a capacidade de responder a consultas simultâneas na semana anterior.
+
+Lives deixam de ser um formato só de audiência passiva e passam a funcionar também como canal de busca em tempo real dentro do próprio vídeo. Quem produz conteúdo ao vivo — lançamentos, tutoriais, webinars, demonstrações de produto — já pode começar a pensar a transmissão também como fonte de respostas, estruturando falas e informações de forma clara o bastante para um assistente de IA conseguir usá-las.
+
+O FIO QUE CONECTA AS TRÊS NOTÍCIAS
+
+Custo de mídia que a média oficial não revela, cliques de busca que só agora ficam possíveis de separar por origem, lives que viram superfície de resposta para um assistente de IA: as três mudanças desta semana apontam para o mesmo lugar. A forma como se mede e se paga por atenção está sendo redesenhada mais rápido do que a maioria dos relatórios de performance consegue acompanhar. Quem decide investimento de mídia com base só na média do mercado — em vez de olhar o comportamento real da própria conta — tende a perceber tarde demais que o CPC "de 4%" já virou outra coisa no seu funil.
+
+É exatamente esse tipo de diagnóstico, comparando o que a sua operação paga de fato contra referências reais de mercado, que está por trás da calculadora de CPL da Unidcom: uma forma gratuita de entender se o seu custo por lead está dentro da curva ou se virou, sem que ninguém tivesse percebido, uma das histórias mais caras da sua operação de marketing.
+
+CTA FINAL
+
+Seu custo por lead também pode estar bem acima da média sem que o painel de resultados mostre isso. Faça o diagnóstico gratuito de CPL da Unidcom e compare seu número com referências reais de mercado: https://unidcom.com.br/2026/08/05/calculadora-cpl-leads-custam-caro/
+
+---
+
+POST DE DIVULGAÇÃO
+
+A Alphabet reportou que o CPC da busca subiu 4% no trimestre. Só que tem anunciante por aí vendo esse custo triplicar — ou quadruplicar — nos últimos três anos.
+
+A média oficial e o número que você paga de verdade nem sempre são a mesma história. Na edição desta semana da nossa newsletter, explico por que essa distância existe, o que mudou na forma como o Google Search Console agora separa cliques vindos de IA, e por que o YouTube acabou de colocar um assistente de IA dentro das próprias lives.
+
+Três mudanças, um fio condutor: medir atenção e custo ficou mais complexo — e mais importante — do que há um ano. Confira a edição completa 👇
