@@ -1,0 +1,43 @@
+ROTULAR OU PERDER ALCANCE: A NOVA REGRA DA META PARA CONTEUDO COM IA
+
+Em 2 de dezembro, a Meta anunciou a regra mais dura ate hoje para conteudo gerado por inteligencia artificial no Facebook e no Instagram, segundo o Social Media Today. A partir de agora, declarar o uso de IA deixou de ser um detalhe de compliance e passou a ser uma condicao de alcance.
+
+O QUE MUDA NO FACEBOOK E NO INSTAGRAM
+
+No Facebook, quando a plataforma identifica sinais de IA em um post que o criador nao rotulou, o conteudo sai das recomendacoes e o autor recebe um aviso de que o alcance foi limitado. Quem reincide pode ter restricoes aplicadas ao perfil inteiro ou a Pagina. O selo que hoje identifica "AI Creator" nas Paginas tambem muda de nome, para "Pagina gerada por IA".
+
+No Instagram, a logica e parecida: conteudo realista sem rotulo deixa de entrar nas recomendacoes, mas a plataforma vai um passo alem e passa a avisar o criador antes, quando detecta sinais de IA no arquivo enviado. Em ambos os casos, o caminho de volta e simples: declarar o uso de IA ou solicitar revisao, ja que a propria Meta reconhece que o sistema de deteccao pode errar.
+
+O QUE ISSO SIGNIFICA PARA QUEM INVESTE EM MARKETING
+
+Se a sua marca usa imagens, videos ou vozes gerados com IA, a declaracao de uso precisa entrar no fluxo de aprovacao de conteudo antes da publicacao, nao depois que o alcance ja caiu. Vale orientar creators e agencias parceiras a fazer o mesmo e acompanhar de perto quedas de alcance em pecas que usam IA, para distinguir queda de algoritmo de penalizacao por ausencia de rotulo. E, como a propria Meta admite falhas de deteccao, mapear o caminho de revisao evita perder dias de distribuicao por um alerta indevido.
+
+FAVORITOS: O GOOGLE TRANSFORMA "SEGUIR" EM SINAL DE DISTRIBUICAO
+
+Um dia antes, em 1 de dezembro, o Search Engine Journal detalhou outra mudanca estrutural: o Google esta fundindo o recurso de Fontes Preferidas com os seguidores do Discover em um unico recurso chamado Favoritos, valido para Top Stories, Discover e para os recursos de IA da Busca. Quem ja seguia uma fonte e migrado automaticamente, e o Google afirma que o uso de Fontes Preferidas cresceu mais de sete vezes neste ano. Perfis de Busca tambem passam a valer globalmente para criadores e publishers com pelo menos 10 mil seguidores no YouTube, Instagram, X ou TikTok.
+
+Na pratica, o vinculo direto com o leitor passou a pesar na distribuicao: ser favoritado em um canal agora conta nos demais. Vale atualizar botoes e links de blog e newsletter para a nova nomenclatura, convidar a base a favoritar o site e confirmar no Search Console se o conteudo esta incluido nos recursos de IA generativa da Busca, pre-requisito para aparecer como favorito no AI Mode e nos AI Overviews.
+
+MAIS VERBA, MAIS DISPUTA: O BRASIL NA ROTA DO CRESCIMENTO PUBLICITARIO DE 2027
+
+Completa o cenario a previsao global de investimento publicitario da Dentsu, divulgada pelo Meio & Mensagem em 2 de dezembro: o mercado brasileiro deve crescer 6,5% em 2027, o maior avanco das Americas, a frente dos proprios Estados Unidos (+6,4%). No total global, a alta projetada e de 6,3%, com a midia digital superando 70% do investimento pela primeira vez. Por canal, retail media lidera (+12,9%), seguido por video sob demanda de emissoras (+12,4%) e social pago (+11%); por setor, tecnologia puxa o crescimento (+11,8%), a frente de viagens e transporte (+8%) e varejo (+7,7%).
+
+Com mais verba circulando, a disputa por atencao nos leiloes tende a esquentar justamente nos canais que mais crescem. Para o planejamento de 2027, e o momento de revisar a divisao entre busca, social pago e retail media, e garantir que a mensuracao por canal esteja pronta antes de qualquer ampliacao de orcamento. Crescimento de mercado nao e resultado automatico de conta: quem nao medir o retorno por canal tende a pagar mais caro pela mesma audiencia.
+
+O FIO QUE CONECTA AS TRES MUDANCAS
+
+Rotular IA, favoritar fontes confiaveis e medir o retorno por canal sao, no fundo, a mesma exigencia vestida de tres formas diferentes: as plataformas estao recompensando quem consegue provar transparencia e relevancia, e penalizando quem trata distribuicao como garantida. Vale revisar, nesta ordem, o fluxo de aprovacao de conteudo com IA, a nomenclatura de "seguir" nos seus canais proprios e a regua de mensuracao que vai sustentar o orcamento de 2027.
+
+CTA FINAL
+
+Se declarar o uso de IA em cada peca de conteudo virou parte do fluxo de trabalho, medir quanto cada lead custa tambem deveria ser. Descubra, de graca, quanto esta custando cada lead gerado pelas suas campanhas com a Calculadora de CPL da Unidcom: https://unidcom.com.br/2026/08/05/calculadora-cpl-leads-custam-caro/
+
+---
+
+POST DE DIVULGACAO
+
+A Meta decidiu que rotular conteudo com IA nao e mais opcional: a partir de 2 de dezembro, posts com IA detectada e sem declaracao saem das recomendacoes no Facebook e no Instagram, e quem reincide pode perder alcance no perfil inteiro.
+
+Na nova edicao da nossa newsletter, explicamos essa mudanca, como o Google transformou "seguir" em sinal de distribuicao com o recurso Favoritos, e por que o Brasil deve crescer mais que os EUA em investimento publicitario em 2027.
+
+Leia a edicao completa.
