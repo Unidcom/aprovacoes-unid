@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Cadastro quase concluído | Concurso Cultural de Natal · Sicredi Dexis</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#06301a">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@0,600;0,700;0,800;1,700;1,800;1,900&family=Nunito:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --verde: #3FA110; --verde-esc: #146E37; --verde-claro: #D7E6C8; --amarelo: #FFCD00;
+    --magenta: #E60050; --cinza: #5A645A; --noite: #06301a; --noite2: #021a0c;
+    --r: 22px; /* canto padrão: um reto (sup. esq.) + três arredondados */
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { min-height: 100%; }
+  body {
+    font-family: "Nunito", system-ui, sans-serif; color: #fff; overflow-x: hidden;
+    background: radial-gradient(120% 90% at 30% 45%, #0d4a24 0%, var(--noite) 50%, var(--noite2) 100%) fixed;
+  }
+  #snow, #confetti { position: fixed; inset: 0; pointer-events: none; z-index: 0; }
+  #confetti { z-index: 5; }
+  .glow { position: fixed; border-radius: 50%; filter: blur(60px); pointer-events: none; z-index: 0; }
+  .glow.g { width: 56vmax; height: 56vmax; right: -10vmax; top: -6vmax; background: radial-gradient(circle, rgba(63,161,16,.45), transparent 65%); }
+  .glow.m { width: 40vmax; height: 40vmax; left: -12vmax; bottom: -16vmax; background: radial-gradient(circle, rgba(230,0,80,.16), transparent 65%); }
+
+  .page { position: relative; z-index: 1; min-height: 100vh; min-height: 100dvh; display: grid; grid-template-rows: auto 1fr auto; max-width: 1200px; margin: 0 auto; padding: 22px 28px 14px; }
+  header { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+  header img.brand { height: 30px; display: block; }
+  header a.back { font-weight: 700; font-size: 14px; color: rgba(255,255,255,.75); text-decoration: none; }
+  header a.back:hover { color: #fff; text-decoration: underline; }
+
+  main { display: grid; grid-template-columns: minmax(0, 1.08fr) minmax(0, .92fr); align-items: center; gap: 56px; padding: 26px 0; }
+  main > * { min-width: 0; }
+
+  /* ---------- progresso ---------- */
+  .progress { display: grid; gap: 10px; max-width: 520px; }
+  .chips { display: flex; flex-wrap: wrap; gap: 8px; }
+  .chip { display: inline-flex; align-items: center; gap: 7px; font-weight: 800; font-size: 13.5px; padding: 7px 14px 7px 8px; border-radius: 0 999px 999px 999px; background: rgba(255,255,255,.12); color: var(--verde-claro); }
+  .chip i { width: 22px; height: 22px; border-radius: 50%; display: grid; place-items: center; font-style: normal; font-size: 13px; font-weight: 900; background: var(--verde); color: #fff; }
+  .chip.now { background: var(--amarelo); color: var(--verde-esc); animation: nudge 1.6s ease-in-out infinite; }
+  .chip.now i { background: var(--verde-esc); color: var(--amarelo); }
+  @keyframes nudge { 0%, 100% { transform: none } 50% { transform: translateY(-2px) } }
+  .bar { height: 10px; border-radius: 99px; background: rgba(255,255,255,.14); overflow: hidden; }
+  .bar span { display: block; height: 100%; width: 0; border-radius: 99px; background: linear-gradient(90deg, var(--verde), #8be03a 70%, var(--amarelo)); animation: fill 1.4s .3s cubic-bezier(.3,1,.4,1) forwards; }
+  @keyframes fill { to { width: 90% } }
+  .bar-label { font-size: 13px; font-weight: 800; color: var(--verde-claro); }
+  .bar-label b { color: var(--amarelo); }
+
+  /* ---------- texto + CTA ---------- */
+  h1 { font: italic 900 clamp(40px, min(4.6vw, 7vh), 64px)/1.02 "Exo 2"; margin: 22px 0 12px; letter-spacing: -.5px; text-wrap: balance; }
+  h1 em { font-style: italic; color: var(--amarelo); display: block; }
+  .lead { font-size: 18px; font-weight: 600; color: var(--verde-claro); max-width: 520px; line-height: 1.45; }
+  .lead b { color: #fff; }
+
+  .ask { font: 800 20px "Nunito"; color: #fff; margin-top: 4px; }
+  .handle { position: relative; display: inline-block; margin-top: 8px; }
+  .handle span { display: inline-block; font: italic 900 clamp(44px, 5vw, 64px)/1 "Exo 2"; letter-spacing: -1px; color: #fff; padding: 2px 6px 6px 0; text-shadow: 0 4px 0 rgba(0,40,15,.55), 0 10px 26px rgba(0,0,0,.35); animation: pop .7s .5s cubic-bezier(.2,1.6,.4,1) both; }
+  @keyframes pop { 0% { transform: scale(.6); opacity: 0 } 100% { transform: scale(1); opacity: 1 } }
+  .handle .arrow { position: absolute; right: -52px; top: 34px; width: 50px; height: 60px; color: var(--amarelo); animation: nudge 1.2s ease-in-out infinite; }
+  @keyframes nudge { 0%, 100% { translate: 0 0 } 50% { translate: 0 6px } }
+  .handle + .cta { margin-top: 30px; }
+  @media (max-width: 980px) { .ask { font-size: 17px; } .handle span { font-size: clamp(34px, 10vw, 52px); padding: 2px 4px 6px; } .handle .arrow { right: -36px; width: 34px; height: 44px; top: 30px; } .handle + .cta { margin-top: 24px; } }
+  @media (max-width: 420px) { .handle .arrow { display: none; } }
+  .cta-label { margin-top: 28px; display: block; font: 800 13px "Exo 2"; letter-spacing: 3px; color: var(--amarelo); }
+  .cta { margin-top: 10px; width: 100%; max-width: 540px; display: flex; align-items: center; gap: 16px; text-decoration: none; background: var(--amarelo); color: var(--verde-esc); padding: 14px 22px 14px 14px; border-radius: 0 999px 999px 999px; box-shadow: 0 7px 0 #b89300, 0 20px 50px rgba(255,205,0,.28); transition: transform .12s, box-shadow .12s; position: relative; isolation: isolate; }
+  .cta::after { content: ""; position: absolute; inset: -6px; border-radius: inherit; border: 3px solid var(--amarelo); opacity: 0; z-index: -1; animation: ring 2s 1.6s ease-out infinite; }
+  @keyframes ring { 0% { opacity: .9; transform: scale(.96) } 100% { opacity: 0; transform: scale(1.12) } }
+  .cta:hover { transform: translateY(-2px); }
+  .cta:active { transform: translateY(5px); box-shadow: 0 2px 0 #b89300, 0 10px 30px rgba(255,205,0,.25); }
+  .cta .go { margin-left: auto; flex: none; width: 46px; height: 46px; border-radius: 50%; background: var(--verde-esc); color: var(--amarelo); display: grid; place-items: center; animation: go 1.2s ease-in-out infinite; }
+  .cta .go svg { width: 24px; height: 24px; }
+  @keyframes go { 0%, 100% { transform: translateX(0) } 50% { transform: translateX(5px) } }
+  .cta .ico { flex: none; width: 64px; height: 64px; border-radius: 50%; display: grid; place-items: center; background: radial-gradient(circle at 30% 107%, #fdf497 0%, #fd5949 45%, #d6249f 60%, #285AEB 95%); color: #fff; }
+  .cta .ico svg { width: 34px; height: 34px; }
+  .cta .t { display: grid; line-height: 1.05; }
+  .cta .t { text-align: left; } .cta .t strong { font: italic 900 30px "Exo 2"; letter-spacing: -.3px; }
+  .cta .t small { font-size: 15px; font-weight: 800; margin-top: 5px; }
+  .hint { margin-top: 18px; font-size: 14.5px; font-weight: 600; color: rgba(255,255,255,.75); max-width: 500px; }
+  .hint b { color: #fff; }
+
+  /* ---------- cartão de perfil (direita) ---------- */
+  .visual { position: relative; display: grid; justify-items: center; }
+  .visual .logo { width: min(440px, 92%); height: auto; filter: drop-shadow(0 10px 20px rgba(0,20,8,.45)); margin-bottom: -8px; position: relative; z-index: 2; }
+  .turma { position: relative; width: min(460px, 100%); height: 300px; margin-top: 6px; }
+  .turma img { position: absolute; bottom: 0; height: auto; filter: drop-shadow(0 14px 14px rgba(0,25,10,.45)); animation: hop 2.4s ease-in-out infinite; }
+  .turma .floor { position: absolute; left: 6%; right: 6%; bottom: -14px; height: 34px; border-radius: 50%; background: radial-gradient(closest-side, rgba(0,0,0,.45), transparent); }
+  .profile { position: relative; z-index: 1; width: min(400px, 100%); background: #fff; color: #1d2a22; border-radius: 0 28px 28px 28px; padding: 22px 22px 18px; box-shadow: 0 40px 90px rgba(0,0,0,.45); text-decoration: none; display: block; transition: transform .25s; }
+  .profile:hover { transform: translateY(-4px) rotate(-.5deg); }
+  .profile::before { content: ""; position: absolute; left: 0; top: 0; width: 64px; height: 6px; background: var(--amarelo); }
+  .p-top { display: flex; align-items: center; gap: 14px; }
+  .avatar { flex: none; width: 74px; height: 74px; border-radius: 50%; padding: 3px; background: conic-gradient(from 200deg, #feda75, #fa7e1e, #d62976, #962fbf, #4f5bd5, #feda75); }
+  .avatar div { width: 100%; height: 100%; border-radius: 50%; border: 3px solid #fff; background: var(--verde-esc); display: grid; place-items: center; overflow: hidden; }
+  .avatar img { width: 82%; }
+  .p-id { display: grid; gap: 2px; min-width: 0; }
+  .p-id strong { font: 800 18px "Nunito"; }
+  .p-id span { font-size: 13.5px; color: var(--cinza); font-weight: 600; }
+  .follow { margin-top: 16px; display: flex; align-items: center; justify-content: center; gap: 8px; width: 100%; padding: 12px; border-radius: 0 12px 12px 12px; background: var(--verde); color: #fff; font: 800 17px "Nunito"; position: relative; overflow: hidden; }
+  .follow::after { content: ""; position: absolute; inset: 0; background: linear-gradient(110deg, transparent 35%, rgba(255,255,255,.45) 50%, transparent 65%); transform: translateX(-100%); animation: shine 2.6s 1.2s ease-in-out infinite; }
+  @keyframes shine { 0% { transform: translateX(-100%) } 45%, 100% { transform: translateX(100%) } }
+  .grid { margin-top: 14px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 4px; }
+  .grid div { aspect-ratio: 1; display: grid; place-items: end center; overflow: hidden; background: radial-gradient(circle at 50% 40%, #59c428, var(--verde) 60%, #237d22); }
+  .grid div:nth-child(1) { border-radius: 0 0 0 10px; } .grid div:nth-child(3) { border-radius: 0 0 10px 0; }
+  .grid img { width: 78%; transform: translateY(8%); filter: drop-shadow(0 4px 6px rgba(0,30,10,.35)); }
+  .tap { position: absolute; right: -14px; bottom: 118px; z-index: 3; width: 58px; height: 58px; border-radius: 50%; background: #fff; display: grid; place-items: center; box-shadow: 0 10px 24px rgba(0,0,0,.35); font-size: 28px; animation: tap 1.6s ease-in-out infinite; }
+  @keyframes tap { 0%, 100% { transform: translate(0,0) scale(1) } 50% { transform: translate(-10px,-6px) scale(.92) } }
+  .peek { position: absolute; z-index: 2; height: auto; filter: drop-shadow(0 12px 14px rgba(0,25,10,.45)); }
+  .peek.l { width: 120px; left: -40px; bottom: -26px; transform: rotate(-8deg); animation: hop 2.4s ease-in-out infinite; }
+  .peek.r { width: 104px; right: -52px; top: 34%; transform: rotate(9deg); animation: hop 2.4s .6s ease-in-out infinite; }
+  @keyframes hop { 0%, 100% { translate: 0 0 } 15% { translate: 0 -14px } 30% { translate: 0 0 } }
+  .spark { position: absolute; width: 22px; height: 22px; background: currentColor; clip-path: polygon(50% 0, 60% 40%, 100% 50%, 60% 60%, 50% 100%, 40% 60%, 0 50%, 40% 40%); animation: tw 2.2s ease-in-out infinite; }
+  @keyframes tw { 0%, 100% { transform: scale(.3); opacity: .2 } 50% { transform: scale(1); opacity: 1 } }
+
+  /* ---------- próximos passos ---------- */
+  .next { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 6px; }
+  .next div { background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.12); border-radius: 0 var(--r) var(--r) var(--r); padding: 16px 18px; display: grid; grid-template-columns: auto 1fr; gap: 4px 12px; align-items: center; }
+  .next b { grid-row: span 2; width: 40px; height: 40px; border-radius: 50%; background: var(--verde); display: grid; place-items: center; font: italic 900 20px "Exo 2"; }
+  .next strong { font: italic 800 18px "Exo 2"; }
+  .next span { font-size: 14px; color: var(--verde-claro); font-weight: 600; }
+
+  footer { display: flex; justify-content: space-between; gap: 16px; font-size: 12px; color: rgba(255,255,255,.62); font-weight: 600; padding-top: 10px; }
+  footer a { color: #fff; font-weight: 800; }
+
+  @media (max-width: 980px) {
+    .page { padding: 16px 18px 12px; }
+    main { grid-template-columns: 1fr; gap: 34px; padding-top: 16px; text-align: center; }
+    .progress, .lead, .hint { margin-left: auto; margin-right: auto; }
+    .chips { justify-content: center; }
+    h1 { font-size: clamp(34px, 9.6vw, 50px); margin-top: 18px; }
+    .lead { font-size: 16.5px; }
+    .cta { margin-left: auto; margin-right: auto; padding: 12px 14px 12px 12px; gap: 12px; }
+    .cta .t strong { font-size: 23px; } .cta .t small { font-size: 13.5px; }
+    .cta .ico { width: 52px; height: 52px; } .cta .go { width: 38px; height: 38px; }
+    .turma { height: 230px; width: min(360px, 100%); }
+    .visual .logo { width: min(340px, 88%); }
+    .peek.l { width: 92px; left: -12px; } .peek.r { width: 78px; right: -10px; top: auto; bottom: -30px; }
+    .tap { bottom: 150px; }
+    .tap { right: 4px; }
+    .next { grid-template-columns: 1fr; text-align: left; }
+    header img.brand { height: 24px; }
+    header a.back { font-size: 13px; white-space: nowrap; } header a.back .long { display: none; }
+    footer { flex-direction: column; align-items: center; text-align: center; padding: 16px 0 6px; }
+  }
+  @media (max-width: 420px) { .chip { font-size: 12.5px; } .cta .t strong { font-size: 20px; } .cta .t small { font-size: 12.5px; } .turma { height: 200px; } }
+  @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; } }
+</style>
+</head>
+<body>
+<canvas id="snow" aria-hidden="true"></canvas>
+<canvas id="confetti" aria-hidden="true"></canvas>
+<div class="glow g" aria-hidden="true"></div><div class="glow m" aria-hidden="true"></div>
+
+<div class="page">
+  <header>
+    <img class="brand" src="img/logo_dexis.webp" alt="Sicredi Dexis">
+    <a class="back" href="index.html">← Voltar<span class="long"> ao concurso</span></a>
+  </header>
+
+  <main>
+    <section aria-labelledby="t">
+      <div class="progress">
+        <div class="chips">
+          <span class="chip"><i>✓</i>Cadastro</span>
+          <span class="chip"><i>✓</i>Frase enviada</span>
+          <span class="chip now"><i>3</i>Seguir @sicredidexis</span>
+        </div>
+        <div class="bar" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100" aria-label="Inscrição 90% concluída"><span></span></div>
+        <span class="bar-label">90% concluído · <b>Falta só 1 passo</b></span>
+      </div>
+
+      <h1 id="t"><span id="hi">Cadastro quase concluído!</span><em>Falta só 1 passo.</em></h1>
+      <p class="ask">Para validar sua participação, siga:</p>
+      <div class="handle"><span>@sicredidexis</span><svg class="arrow" viewBox="0 0 60 70" aria-hidden="true"><path d="M12 4c26 6 38 24 30 52" fill="none" stroke="currentColor" stroke-width="4.5" stroke-linecap="round"/><path d="M30 46l12 14 10-16" fill="none" stroke="currentColor" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+
+      <a class="cta" id="cta" href="https://www.instagram.com/sicredidexis/" target="_blank" rel="noopener">
+        <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></span>
+        <span class="t"><strong>Seguir agora</strong><small>abrir o Instagram</small></span>
+        <span class="go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </a>
+
+      <p class="hint">Já segue? <b>Pronto, você está concorrendo!</b> 🔔</p>
+    </section>
+
+    <section class="visual" aria-hidden="true">
+      <img class="logo" src="img/turma_da_dexis.webp" alt="">
+      <div class="turma">
+        <div class="floor"></div>
+        <img src="img/tinha.webp" alt="" style="left:2%;width:24%;bottom:56px;animation-delay:.1s">
+        <img src="img/card.webp" alt="" style="left:38%;width:24%;bottom:74px;animation-delay:.5s">
+        <img src="img/aplicadinho.webp" alt="" style="right:2%;width:25%;bottom:56px;animation-delay:.9s">
+        <img src="img/dindin.webp" alt="" style="left:-2%;width:29%;animation-delay:.3s">
+        <img src="img/escudinho.webp" alt="" style="left:33%;width:34%;bottom:-6px;animation-delay:0s">
+        <img src="img/maq.webp" alt="" style="right:-2%;width:27%;animation-delay:.7s">
+      </div>
+      <i class="spark" style="left:2%;top:18%;color:#FFCD00;animation-delay:.2s"></i>
+      <i class="spark" style="right:4%;top:6%;color:#fff;animation-delay:.9s"></i>
+      <i class="spark" style="left:6%;bottom:30%;color:#ff5c93;animation-delay:1.4s;width:16px;height:16px"></i>
+      <i class="spark" style="right:0;bottom:16%;color:#FFCD00;animation-delay:.5s;width:16px;height:16px"></i>
+    </section>
+    <section class="next" aria-label="O que acontece agora">
+      <div><b>1</b><strong>Siga @sicredidexis</strong><span>É assim que sua frase entra na disputa.</span></div>
+      <div><b>2</b><strong>Ative as notificações</strong><span>Para não perder nenhuma novidade da Turma.</span></div>
+      <div><b>3</b><strong>Fique de olho</strong><span>O resultado sai no nosso Instagram. Boa sorte! 🍀</span></div>
+    </section>
+  </main>
+
+  <footer>
+    <span>Concurso cultural sem sorteio e gratuito, conforme art. 3º, II, da Lei 5.768/71. Esta ação não é patrocinada nem administrada pelo Instagram/Meta.</span>
+    <span><a href="index.html">Voltar ao concurso</a></span>
+  </footer>
+</div>
+
+<script>
+// nome de quem acabou de se cadastrar (gravado pela página do formulário)
+try { const n = sessionStorage.getItem('cc_nome'); if (n) document.getElementById('hi').textContent = `Quase lá, ${n}!`; } catch (e) {}
+
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+// ---------- neve ----------
+const cv = document.getElementById('snow'), cx = cv.getContext('2d'); let flakes = [];
+function size() { cv.width = innerWidth * devicePixelRatio; cv.height = innerHeight * devicePixelRatio; flakes = Array.from({ length: Math.round(innerWidth / 14) }, () => ({ x: Math.random() * cv.width, y: Math.random() * cv.height, r: (.6 + Math.random() * 2.2) * devicePixelRatio, s: (.25 + Math.random() * .8) * devicePixelRatio, d: Math.random() * 6.28, a: .15 + Math.random() * .5 })); }
+size(); addEventListener('resize', size);
+(function snow(t) { cx.clearRect(0, 0, cv.width, cv.height); cx.fillStyle = '#fff'; for (const f of flakes) { f.y += f.s; if (f.y > cv.height + 5) f.y = -5; cx.globalAlpha = f.a; cx.beginPath(); cx.arc(f.x + Math.sin(t / 1300 + f.d) * 12, f.y, f.r, 0, 7); cx.fill(); } if (!reduce) requestAnimationFrame(snow); })(0);
+
+// ---------- confete de comemoração ao chegar ----------
+if (!reduce) {
+  const c2 = document.getElementById('confetti'), x2 = c2.getContext('2d'), dpr = devicePixelRatio;
+  c2.width = innerWidth * dpr; c2.height = innerHeight * dpr;
+  const cols = ['#FFCD00', '#3FA110', '#ffffff', '#ff5c93', '#D7E6C8'];
+  const ps = Array.from({ length: 140 }, () => ({ x: c2.width * (.2 + Math.random() * .6), y: c2.height * .35, vx: (Math.random() - .5) * 18 * dpr, vy: (-8 - Math.random() * 14) * dpr, r: Math.random() * 6.28, vr: (Math.random() - .5) * .3, w: (6 + Math.random() * 8) * dpr, c: cols[Math.floor(Math.random() * cols.length)] }));
+  const t0 = performance.now();
+  (function burst(now) {
+    const k = (now - t0) / 1000; x2.clearRect(0, 0, c2.width, c2.height);
+    for (const p of ps) { p.vy += .45 * dpr; p.vx *= .99; p.x += p.vx; p.y += p.vy; p.r += p.vr; x2.save(); x2.globalAlpha = Math.max(0, 1 - k / 3.2); x2.translate(p.x, p.y); x2.rotate(p.r); x2.fillStyle = p.c; x2.fillRect(-p.w / 2, -p.w / 4, p.w, p.w / 2); x2.restore(); }
+    if (k < 3.3) requestAnimationFrame(burst); else x2.clearRect(0, 0, c2.width, c2.height);
+  })(t0);
+}
+</script>
+</body>
+</html>
