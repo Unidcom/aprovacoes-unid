@@ -38,132 +38,297 @@
 </header>
 
 <main>
-<section class="hero hero--page hero--gradient" aria-label="Aplicações">
+
+<section class="hero hero--page hero--gradient apl-hero" aria-label="Aplicações">
+  <div class="wrap apl-hero__grid">
+    <div>
+      <nav class="breadcrumb" aria-label="Você está em"><a href="index.html">Início</a><span>/</span><span>Aplicações</span></nav>
+      <div class="eyebrow eyebrow--light reveal">Aplicações</div>
+      <h1 class="reveal reveal-d1">A proteção certa para cada rotina.</h1>
+      <p class="lead reveal reveal-d2">Escolha o seu segmento e veja quais produtos SP&lt; Protection fazem parte do dia a dia dessa operação.</p>
+    </div>
+    <div class="apl-picker reveal reveal-d2" role="list">
+      <a class="apl-picker__item glass--dark" role="listitem" href="#odontologia" data-seg-link="odontologia"><span class="apl-picker__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3c-2.2 0-4 1.8-4 4.5 0 2.5 1 4 1.6 6.2.5 2 .9 4.9 2.4 7.3.4.6 1.2.4 1.3-.3L9 16c.2-1 .9-1.6 3-1.6s2.8.6 3 1.6l.7 4.7c.1.7.9.9 1.3.3 1.5-2.4 1.9-5.3 2.4-7.3.6-2.2 1.6-3.7 1.6-6.2C21 4.8 19.2 3 17 3c-1.9 0-2.9 1-5 1S8.9 3 7 3z"/></svg></span><b>Odontologia</b><small><span>7</span> linhas</small></a>
+      <a class="apl-picker__item glass--dark" role="listitem" href="#hospitais" data-seg-link="hospitais"><span class="apl-picker__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M5 21V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16M12 7v6M9 10h6"/></svg></span><b>Hospitais e clínicas</b><small><span>8</span> linhas</small></a>
+      <a class="apl-picker__item glass--dark" role="listitem" href="#farmacias" data-seg-link="farmacias"><span class="apl-picker__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.5 20.5a5 5 0 0 1-7-7l10-10a5 5 0 0 1 7 7zM8.5 8.5l7 7"/></svg></span><b>Farmácias e revendas</b><small><span>4</span> linhas</small></a>
+      <a class="apl-picker__item glass--dark" role="listitem" href="#veterinaria" data-seg-link="veterinaria"><span class="apl-picker__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5a2 2 0 1 1-4 0 2 2 0 0 1 4 0zM17 5a2 2 0 1 1-4 0 2 2 0 0 1 4 0zM7 10.5a2 2 0 1 1-4 0 2 2 0 0 1 4 0zM21 10.5a2 2 0 1 1-4 0 2 2 0 0 1 4 0zM12 12c-3 0-6 4-6 6.5 0 2.5 2.5 3 6 2.2 3.5.8 6 .3 6-2.2C18 16 15 12 12 12z"/></svg></span><b>Veterinária</b><small><span>5</span> linhas</small></a>
+      <a class="apl-picker__item glass--dark" role="listitem" href="#alimenticia" data-seg-link="alimenticia"><span class="apl-picker__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 20h20M4 20V10l5 3V10l5 3V6l6 4v10M8 16h1M13 16h1"/></svg></span><b>Indústria alimentícia</b><small><span>4</span> linhas</small></a>
+      <a class="apl-picker__item glass--dark" role="listitem" href="#laboratorios" data-seg-link="laboratorios"><span class="apl-picker__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6L4 19a2 2 0 0 0 1.7 3h12.6a2 2 0 0 0 1.7-3L14 9V3M7 15h10"/></svg></span><b>Laboratórios e indústrias</b><small><span>4</span> linhas</small></a>
+    </div>
+  </div>
+</section>
+
+<section class="apl-explorer" id="explorar" data-explorer>
+  <div class="apl-tabs" role="tablist" aria-label="Segmentos">
+    <div class="wrap apl-tabs__inner">
+      <button type="button" role="tab" id="tab-odontologia" aria-controls="odontologia" aria-selected="true" data-seg="odontologia"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3c-2.2 0-4 1.8-4 4.5 0 2.5 1 4 1.6 6.2.5 2 .9 4.9 2.4 7.3.4.6 1.2.4 1.3-.3L9 16c.2-1 .9-1.6 3-1.6s2.8.6 3 1.6l.7 4.7c.1.7.9.9 1.3.3 1.5-2.4 1.9-5.3 2.4-7.3.6-2.2 1.6-3.7 1.6-6.2C21 4.8 19.2 3 17 3c-1.9 0-2.9 1-5 1S8.9 3 7 3z"/></svg><span>Odontologia</span></button>
+      <button type="button" role="tab" id="tab-hospitais" aria-controls="hospitais" aria-selected="false" data-seg="hospitais"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M5 21V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16M12 7v6M9 10h6"/></svg><span>Hospitais e clínicas</span></button>
+      <button type="button" role="tab" id="tab-farmacias" aria-controls="farmacias" aria-selected="false" data-seg="farmacias"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.5 20.5a5 5 0 0 1-7-7l10-10a5 5 0 0 1 7 7zM8.5 8.5l7 7"/></svg><span>Farmácias e revendas</span></button>
+      <button type="button" role="tab" id="tab-veterinaria" aria-controls="veterinaria" aria-selected="false" data-seg="veterinaria"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5a2 2 0 1 1-4 0 2 2 0 0 1 4 0zM17 5a2 2 0 1 1-4 0 2 2 0 0 1 4 0zM7 10.5a2 2 0 1 1-4 0 2 2 0 0 1 4 0zM21 10.5a2 2 0 1 1-4 0 2 2 0 0 1 4 0zM12 12c-3 0-6 4-6 6.5 0 2.5 2.5 3 6 2.2 3.5.8 6 .3 6-2.2C18 16 15 12 12 12z"/></svg><span>Veterinária</span></button>
+      <button type="button" role="tab" id="tab-alimenticia" aria-controls="alimenticia" aria-selected="false" data-seg="alimenticia"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 20h20M4 20V10l5 3V10l5 3V6l6 4v10M8 16h1M13 16h1"/></svg><span>Indústria alimentícia</span></button>
+      <button type="button" role="tab" id="tab-laboratorios" aria-controls="laboratorios" aria-selected="false" data-seg="laboratorios"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6L4 19a2 2 0 0 0 1.7 3h12.6a2 2 0 0 0 1.7-3L14 9V3M7 15h10"/></svg><span>Laboratórios e indústrias</span></button>
+    </div>
+  </div>
   <div class="wrap">
-    <nav class="breadcrumb" aria-label="Você está em"><a href="index.html">Início</a><span>/</span><span>Aplicações</span></nav>
-    <div class="eyebrow eyebrow--light reveal">Aplicações</div>
-    <h1 class="reveal reveal-d1">A proteção certa para cada rotina.</h1>
-    <p class="lead reveal reveal-d2">Cada ambiente tem exigências próprias de proteção, conforto e volume. Veja como o portfólio SP&lt; Protection atende cada segmento e quais produtos fazem parte dessa rotina.</p>
+    <article class="apl-panel" id="odontologia" role="tabpanel" aria-labelledby="tab-odontologia" data-panel="odontologia">
+      <div class="apl-panel__top">
+        <div class="apl-panel__media stage">
+          <div class="media-float" data-tilt="4"><img src="assets/img/segmentos/odontologia.jpg" alt="Profissional em consultório odontológico" loading="lazy"></div>
+          <span class="apl-panel__badge glass"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3c-2.2 0-4 1.8-4 4.5 0 2.5 1 4 1.6 6.2.5 2 .9 4.9 2.4 7.3.4.6 1.2.4 1.3-.3L9 16c.2-1 .9-1.6 3-1.6s2.8.6 3 1.6l.7 4.7c.1.7.9.9 1.3.3 1.5-2.4 1.9-5.3 2.4-7.3.6-2.2 1.6-3.7 1.6-6.2C21 4.8 19.2 3 17 3c-1.9 0-2.9 1-5 1S8.9 3 7 3z"/></svg><b>7</b> linhas indicadas</span>
+        </div>
+        <div class="apl-panel__body">
+          <span class="apl-panel__num" aria-hidden="true">01</span>
+          <h2>Odontologia</h2>
+          <p class="lead">O consultório troca descartáveis a cada paciente e passa horas em atendimento. Por isso, conforto e praticidade contam tanto quanto a proteção.</p>
+          <ul class="apl-points">
+          <li><span class="apl-points__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>Troca a cada paciente</li>
+          <li><span class="apl-points__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>Conforto em atendimentos longos</li>
+          <li><span class="apl-points__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>Kits prontos para cada procedimento</li>
+          </ul>
+        </div>
+      </div>
+      <div class="apl-products">
+        <div class="apl-products__head"><h3>Produtos indicados</h3><span>Toque em um produto para ver os detalhes</span></div>
+        <div class="apl-products__grid">
+          <button type="button" class="apl-prod" data-open="kits" data-from="odontologia"><span class="apl-prod__media"><img src="assets/img/produtos/kits.jpg" alt="" loading="lazy"></span><span class="apl-prod__body"><b>Kits de paramentação</b><small>Composições por procedimento</small></span><span class="apl-prod__plus" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></button>
+          <button type="button" class="apl-prod" data-open="mascaras" data-from="odontologia"><span class="apl-prod__media"><img src="assets/img/produtos/mascaras.jpg" alt="" loading="lazy"></span><span class="apl-prod__body"><b>Máscaras</b><small>Descartáveis e antiviral</small></span><span class="apl-prod__plus" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></button>
+          <button type="button" class="apl-prod" data-open="aventais" data-from="odontologia"><span class="apl-prod__media"><img src="assets/img/produtos/aventais.jpg" alt="" loading="lazy"></span><span class="apl-prod__body"><b>Aventais</b><small>TNT, SMS e estéreis</small></span><span class="apl-prod__plus" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></button>
+          <button type="button" class="apl-prod" data-open="toucas" data-from="odontologia"><span class="apl-prod__media"><img src="assets/img/produtos/toucas.jpg" alt="" loading="lazy"></span><span class="apl-prod__body"><b>Toucas</b><small>Soft e Premium</small></span><span class="apl-prod__plus" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></button>
+          <button type="button" class="apl-prod" data-open="campos" data-from="odontologia"><span class="apl-prod__media"><img src="assets/img/produtos/campos.jpg" alt="" loading="lazy"></span><span class="apl-prod__body"><b>Campos</b><small>Mesa, impermeáveis e fenestrados</small></span><span class="apl-prod__plus" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></button>
+          <button type="button" class="apl-prod" data-open="gazes" data-from="odontologia"><span class="apl-prod__media"><img src="assets/img/produtos/gazes.jpg" alt="" loading="lazy"></span><span class="apl-prod__body"><b>Gazes</b><small>100% algodão</small></span><span class="apl-prod__plus" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></button>
+          <button type="button" class="apl-prod" data-open="involucros" data-from="odontologia"><span class="apl-prod__media"><img src="assets/img/produtos/involucros.jpg" alt="" loading="lazy"></span><span class="apl-prod__body"><b>Invólucros</b><small>Proteção de instrumentais</small></span><span class="apl-prod__plus" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></button>
+        </div>
+      </div>
+    </article>
+    <article class="apl-panel" id="hospitais" role="tabpanel" aria-labelledby="tab-hospitais" data-panel="hospitais">
+      <div class="apl-panel__top">
+        <div class="apl-panel__media stage">
+          <div class="media-float" data-tilt="4"><img src="assets/img/segmentos/hospitais.jpg" alt="Profissionais em ambiente hospitalar" loading="lazy"></div>
+          <span class="apl-panel__badge glass"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M5 21V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16M12 7v6M9 10h6"/></svg><b>8</b> linhas indicadas</span>
+        </div>
+        <div class="apl-panel__body">
+          <span class="apl-panel__num" aria-hidden="true">02</span>
+          <h2>Hospitais e clínicas</h2>
+          <p class="lead">Atendimentos, procedimentos e áreas assistenciais que consomem descartáveis em grande volume e exigem padronização.</p>
+          <ul class="apl-points">
+          <li><span class="apl-points__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>Alto volume com padronização</li>
+          <li><span class="apl-points__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>Especificação clara para compras</li>
+          <li><span class="apl-points__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>Abastecimento regular</li>
+          </ul>
+        </div>
+      </div>
+      <div class="apl-products">
+        <div class="apl-products__head"><h3>Produtos indicados</h3><span>Toque em um produto para ver os detalhes</span></div>
+        <div class="apl-products__grid">
+          <button type="button" class="apl-prod" data-open="aventais" data-from="hospitais"><span class="apl-prod__media"><img src="assets/img/produtos/aventais.jpg" alt="" loading="lazy"></span><span class="apl-prod__body"><b>Aventais</b><small>TNT, SMS e estéreis</small></span><span class="apl-prod__plus" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></button>
+          <button type="button" class="apl-prod" data-open="campos" data-from="hospitais"><span class="apl-prod__media"><img src="assets/img/produtos/campos.jpg" alt="" loading="lazy"></span><span class="apl-prod__body"><b>Campos</b><small>Mesa, impermeáveis e fenestrados</small></span><span class="apl-prod__plus" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></button>
+          <button type="button" class="apl-prod" data-open="mascaras" data-from="hospitais"><span class="apl-prod__media"><img src="assets/img/produtos/mascaras.jpg" alt="" loading="lazy"></span><span class="apl-prod__body"><b>Máscaras</b><small>Descartáveis e antiviral</small></span><span class="apl-prod__plus" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></button>
+          <button type="button" class="apl-prod" data-open="toucas" data-from="hospitais"><span class="apl-prod__media"><img src="assets/img/produtos/toucas.jpg" alt="" loading="lazy"></span><span class="apl-prod__body"><b>Toucas</b><small>Soft e Premium</small></span><span class="apl-prod__plus" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></button>
+          <button type="button" class="apl-prod" data-open="propes" data-from="hospitais"><span class="apl-prod__media"><img src="assets/img/produtos/propes.jpg" alt="" loading="lazy"></span><span class="apl-prod__body"><b>Propés</b><small>Soft e Premium</small></span><span class="apl-prod__plus" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></button>
+          <button type="button" class="apl-prod" data-open="gazes" data-from="hospitais"><span class="apl-prod__media"><img src="assets/img/produtos/gazes.jpg" alt="" loading="lazy"></span><span class="apl-prod__body"><b>Gazes</b><small>100% algodão</small></span><span class="apl-prod__plus" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></button>
+          <button type="button" class="apl-prod" data-open="involucros" data-from="hospitais"><span class="apl-prod__media"><img src="assets/img/produtos/involucros.jpg" alt="" loading="lazy"></span><span class="apl-prod__body"><b>Invólucros</b><small>Proteção de instrumentais</small></span><span class="apl-prod__plus" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></button>
+          <button type="button" class="apl-prod" data-open="kits" data-from="hospitais"><span class="apl-prod__media"><img src="assets/img/produtos/kits.jpg" alt="" loading="lazy"></span><span class="apl-prod__body"><b>Kits de paramentação</b><small>Composições por procedimento</small></span><span class="apl-prod__plus" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></button>
+        </div>
+      </div>
+    </article>
+    <article class="apl-panel" id="farmacias" role="tabpanel" aria-labelledby="tab-farmacias" data-panel="farmacias">
+      <div class="apl-panel__top">
+        <div class="apl-panel__media stage">
+          <div class="media-float" data-tilt="4"><img src="assets/img/segmentos/farmacias.jpg" alt="Ambiente de atendimento e saúde" loading="lazy"></div>
+          <span class="apl-panel__badge glass"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.5 20.5a5 5 0 0 1-7-7l10-10a5 5 0 0 1 7 7zM8.5 8.5l7 7"/></svg><b>4</b> linhas indicadas</span>
+        </div>
+        <div class="apl-panel__body">
+          <span class="apl-panel__num" aria-hidden="true">03</span>
+          <h2>Farmácias e revendas</h2>
+          <p class="lead">Na prateleira, o produto precisa ser fácil de reconhecer e de recomprar. Embalagens pensadas para o consumidor final e itens de giro.</p>
+          <ul class="apl-points">
+          <li><span class="apl-points__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>Embalagem pensada para a prateleira</li>
+          <li><span class="apl-points__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>Produtos de giro e recompra</li>
+          <li><span class="apl-points__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>Itens para profissionais e consumidores</li>
+          </ul>
+        </div>
+      </div>
+      <div class="apl-products">
+        <div class="apl-products__head"><h3>Produtos indicados</h3><span>Toque em um produto para ver os detalhes</span></div>
+        <div class="apl-products__grid">
+          <button type="button" class="apl-prod" data-open="mascaras" data-from="farmacias"><span class="apl-prod__media"><img src="assets/img/produtos/mascaras.jpg" alt="" loading="lazy"></span><span class="apl-prod__body"><b>Máscaras</b><small>Descartáveis e antiviral</small></span><span class="apl-prod__plus" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></button>
+          <button type="button" class="apl-prod" data-open="gazes" data-from="farmacias"><span class="apl-prod__media"><img src="assets/img/produtos/gazes.jpg" alt="" loading="lazy"></span><span class="apl-prod__body"><b>Gazes</b><small>100% algodão</small></span><span class="apl-prod__plus" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></button>
+          <button type="button" class="apl-prod" data-open="toucas" data-from="farmacias"><span class="apl-prod__media"><img src="assets/img/produtos/toucas.jpg" alt="" loading="lazy"></span><span class="apl-prod__body"><b>Toucas</b><small>Soft e Premium</small></span><span class="apl-prod__plus" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></button>
+          <button type="button" class="apl-prod" data-open="propes" data-from="farmacias"><span class="apl-prod__media"><img src="assets/img/produtos/propes.jpg" alt="" loading="lazy"></span><span class="apl-prod__body"><b>Propés</b><small>Soft e Premium</small></span><span class="apl-prod__plus" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></button>
+        </div>
+      </div>
+    </article>
+    <article class="apl-panel" id="veterinaria" role="tabpanel" aria-labelledby="tab-veterinaria" data-panel="veterinaria">
+      <div class="apl-panel__top">
+        <div class="apl-panel__media stage">
+          <div class="media-float" data-tilt="4"><img src="assets/img/segmentos/veterinaria.jpg" alt="Atendimento veterinário" loading="lazy"></div>
+          <span class="apl-panel__badge glass"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5a2 2 0 1 1-4 0 2 2 0 0 1 4 0zM17 5a2 2 0 1 1-4 0 2 2 0 0 1 4 0zM7 10.5a2 2 0 1 1-4 0 2 2 0 0 1 4 0zM21 10.5a2 2 0 1 1-4 0 2 2 0 0 1 4 0zM12 12c-3 0-6 4-6 6.5 0 2.5 2.5 3 6 2.2 3.5.8 6 .3 6-2.2C18 16 15 12 12 12z"/></svg><b>5</b> linhas indicadas</span>
+        </div>
+        <div class="apl-panel__body">
+          <span class="apl-panel__num" aria-hidden="true">04</span>
+          <h2>Veterinária</h2>
+          <p class="lead">Consultas, cirurgias e procedimentos em clínicas e hospitais veterinários pedem a mesma barreira de proteção da saúde humana.</p>
+          <ul class="apl-points">
+          <li><span class="apl-points__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>Barreira em cirurgias e procedimentos</li>
+          <li><span class="apl-points__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>Rotina de clínicas e hospitais veterinários</li>
+          <li><span class="apl-points__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>Linha completa para o canal veterinário</li>
+          </ul>
+        </div>
+      </div>
+      <div class="apl-products">
+        <div class="apl-products__head"><h3>Produtos indicados</h3><span>Toque em um produto para ver os detalhes</span></div>
+        <div class="apl-products__grid">
+          <button type="button" class="apl-prod" data-open="aventais" data-from="veterinaria"><span class="apl-prod__media"><img src="assets/img/produtos/aventais.jpg" alt="" loading="lazy"></span><span class="apl-prod__body"><b>Aventais</b><small>TNT, SMS e estéreis</small></span><span class="apl-prod__plus" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></button>
+          <button type="button" class="apl-prod" data-open="campos" data-from="veterinaria"><span class="apl-prod__media"><img src="assets/img/produtos/campos.jpg" alt="" loading="lazy"></span><span class="apl-prod__body"><b>Campos</b><small>Mesa, impermeáveis e fenestrados</small></span><span class="apl-prod__plus" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></button>
+          <button type="button" class="apl-prod" data-open="mascaras" data-from="veterinaria"><span class="apl-prod__media"><img src="assets/img/produtos/mascaras.jpg" alt="" loading="lazy"></span><span class="apl-prod__body"><b>Máscaras</b><small>Descartáveis e antiviral</small></span><span class="apl-prod__plus" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></button>
+          <button type="button" class="apl-prod" data-open="toucas" data-from="veterinaria"><span class="apl-prod__media"><img src="assets/img/produtos/toucas.jpg" alt="" loading="lazy"></span><span class="apl-prod__body"><b>Toucas</b><small>Soft e Premium</small></span><span class="apl-prod__plus" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></button>
+          <button type="button" class="apl-prod" data-open="gazes" data-from="veterinaria"><span class="apl-prod__media"><img src="assets/img/produtos/gazes.jpg" alt="" loading="lazy"></span><span class="apl-prod__body"><b>Gazes</b><small>100% algodão</small></span><span class="apl-prod__plus" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></button>
+        </div>
+      </div>
+    </article>
+    <article class="apl-panel" id="alimenticia" role="tabpanel" aria-labelledby="tab-alimenticia" data-panel="alimenticia">
+      <div class="apl-panel__top">
+        <div class="apl-panel__media stage">
+          <div class="media-float" data-tilt="4"><img src="assets/img/segmentos/alimenticia.jpg" alt="Ambiente industrial" loading="lazy"></div>
+          <span class="apl-panel__badge glass"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 20h20M4 20V10l5 3V10l5 3V6l6 4v10M8 16h1M13 16h1"/></svg><b>4</b> linhas indicadas</span>
+        </div>
+        <div class="apl-panel__body">
+          <span class="apl-panel__num" aria-hidden="true">05</span>
+          <h2>Indústria alimentícia</h2>
+          <p class="lead">Frigoríficos, abatedouros, laticínios e outras linhas de produção que precisam de higiene e controle o tempo todo.</p>
+          <ul class="apl-points">
+          <li><span class="apl-points__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>Higiene em turnos contínuos</li>
+          <li><span class="apl-points__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>Volume para equipes grandes</li>
+          <li><span class="apl-points__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>Proteção da cabeça aos pés</li>
+          </ul>
+        </div>
+      </div>
+      <div class="apl-products">
+        <div class="apl-products__head"><h3>Produtos indicados</h3><span>Toque em um produto para ver os detalhes</span></div>
+        <div class="apl-products__grid">
+          <button type="button" class="apl-prod" data-open="toucas" data-from="alimenticia"><span class="apl-prod__media"><img src="assets/img/produtos/toucas.jpg" alt="" loading="lazy"></span><span class="apl-prod__body"><b>Toucas</b><small>Soft e Premium</small></span><span class="apl-prod__plus" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></button>
+          <button type="button" class="apl-prod" data-open="aventais" data-from="alimenticia"><span class="apl-prod__media"><img src="assets/img/produtos/aventais.jpg" alt="" loading="lazy"></span><span class="apl-prod__body"><b>Aventais</b><small>TNT, SMS e estéreis</small></span><span class="apl-prod__plus" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></button>
+          <button type="button" class="apl-prod" data-open="mascaras" data-from="alimenticia"><span class="apl-prod__media"><img src="assets/img/produtos/mascaras.jpg" alt="" loading="lazy"></span><span class="apl-prod__body"><b>Máscaras</b><small>Descartáveis e antiviral</small></span><span class="apl-prod__plus" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></button>
+          <button type="button" class="apl-prod" data-open="propes" data-from="alimenticia"><span class="apl-prod__media"><img src="assets/img/produtos/propes.jpg" alt="" loading="lazy"></span><span class="apl-prod__body"><b>Propés</b><small>Soft e Premium</small></span><span class="apl-prod__plus" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></button>
+        </div>
+      </div>
+    </article>
+    <article class="apl-panel" id="laboratorios" role="tabpanel" aria-labelledby="tab-laboratorios" data-panel="laboratorios">
+      <div class="apl-panel__top">
+        <div class="apl-panel__media stage">
+          <div class="media-float" data-tilt="4"><img src="assets/img/segmentos/laboratorios.jpg" alt="Ambiente laboratorial" loading="lazy"></div>
+          <span class="apl-panel__badge glass"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6L4 19a2 2 0 0 0 1.7 3h12.6a2 2 0 0 0 1.7-3L14 9V3M7 15h10"/></svg><b>4</b> linhas indicadas</span>
+        </div>
+        <div class="apl-panel__body">
+          <span class="apl-panel__num" aria-hidden="true">06</span>
+          <h2>Laboratórios e indústrias</h2>
+          <p class="lead">Ambientes técnicos em que uma contaminação compromete o resultado. Proteção para análises, manipulação e processos.</p>
+          <ul class="apl-points">
+          <li><span class="apl-points__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>Controle de contaminação</li>
+          <li><span class="apl-points__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>Proteção em análises e manipulação</li>
+          <li><span class="apl-points__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>Descartáveis em cada etapa</li>
+          </ul>
+        </div>
+      </div>
+      <div class="apl-products">
+        <div class="apl-products__head"><h3>Produtos indicados</h3><span>Toque em um produto para ver os detalhes</span></div>
+        <div class="apl-products__grid">
+          <button type="button" class="apl-prod" data-open="aventais" data-from="laboratorios"><span class="apl-prod__media"><img src="assets/img/produtos/aventais.jpg" alt="" loading="lazy"></span><span class="apl-prod__body"><b>Aventais</b><small>TNT, SMS e estéreis</small></span><span class="apl-prod__plus" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></button>
+          <button type="button" class="apl-prod" data-open="mascaras" data-from="laboratorios"><span class="apl-prod__media"><img src="assets/img/produtos/mascaras.jpg" alt="" loading="lazy"></span><span class="apl-prod__body"><b>Máscaras</b><small>Descartáveis e antiviral</small></span><span class="apl-prod__plus" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></button>
+          <button type="button" class="apl-prod" data-open="toucas" data-from="laboratorios"><span class="apl-prod__media"><img src="assets/img/produtos/toucas.jpg" alt="" loading="lazy"></span><span class="apl-prod__body"><b>Toucas</b><small>Soft e Premium</small></span><span class="apl-prod__plus" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></button>
+          <button type="button" class="apl-prod" data-open="propes" data-from="laboratorios"><span class="apl-prod__media"><img src="assets/img/produtos/propes.jpg" alt="" loading="lazy"></span><span class="apl-prod__body"><b>Propés</b><small>Soft e Premium</small></span><span class="apl-prod__plus" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></button>
+        </div>
+      </div>
+    </article>
   </div>
 </section>
 
-<nav class="app-index" aria-label="Segmentos">
+<section class="bg-soft apl-map-section">
   <div class="wrap">
-    <div class="app-index__bar glass">
-      <a href="#odontologia">Odontologia</a>
-      <a href="#hospitais">Hospitais e clínicas</a>
-      <a href="#farmacias">Farmácias e revendas</a>
-      <a href="#veterinaria">Veterinária</a>
-      <a href="#alimenticia">Indústria alimentícia</a>
-      <a href="#laboratorios">Laboratórios e indústrias</a>
-    </div>
-  </div>
-</nav>
-
-<section id="odontologia" class="app-section">
-  <div class="wrap app-row">
-    <div class="app-row__media stage reveal">
-      <div class="media-float" data-tilt="5"><img src="assets/img/segmentos/odontologia.jpg" alt="Profissional em consultório odontológico" loading="lazy"></div>
-    </div>
-    <div class="app-row__body">
-      <span class="app-row__num reveal" aria-hidden="true">01</span>
-      <h2 class="reveal reveal-d1">Odontologia</h2>
-      <p class="lead reveal reveal-d2">O consultório troca descartáveis a cada paciente e passa horas em atendimento. Por isso, conforto e praticidade contam tanto quanto a proteção. Kits completos, máscaras, aventais e toucas pensados para dentistas, clínicas e para quem abastece esse mercado.</p>
-      <div class="app-row__products reveal reveal-d2">
-        <small>Produtos indicados</small>
-        <ul><li>Kits de paramentação</li><li>Máscaras</li><li>Aventais</li><li>Toucas</li><li>Campos</li><li>Gazes</li></ul>
+    <div class="section-head section-head--split">
+      <div>
+        <div class="eyebrow reveal">Mapa de aplicação</div>
+        <h2 class="reveal reveal-d1">Todo o portfólio, segmento por segmento.</h2>
       </div>
-      <a class="link-arrow reveal reveal-d3" href="produtos.html#filtro=odonto">Ver produtos para odontologia <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <p class="lead reveal reveal-d2">Veja de uma vez onde cada linha é indicada. Passe o mouse sobre um segmento para destacá-lo, ou toque em um produto para ver os detalhes.</p>
     </div>
-  </div>
-</section>
-
-<section id="hospitais" class="app-section bg-soft">
-  <div class="wrap app-row app-row--rev">
-    <div class="app-row__media stage reveal">
-      <div class="media-float" data-tilt="5"><img src="assets/img/segmentos/hospitais.jpg" alt="Profissionais em ambiente hospitalar" loading="lazy"></div>
-    </div>
-    <div class="app-row__body">
-      <span class="app-row__num reveal" aria-hidden="true">02</span>
-      <h2 class="reveal reveal-d1">Hospitais e clínicas</h2>
-      <p class="lead reveal reveal-d2">Atendimentos, procedimentos e áreas assistenciais que consomem descartáveis em grande volume e exigem padronização. Abastecimento regular, especificações claras e linhas completas para o dia a dia hospitalar.</p>
-      <div class="app-row__products reveal reveal-d2">
-        <small>Produtos indicados</small>
-        <ul><li>Aventais</li><li>Campos</li><li>Máscaras</li><li>Toucas</li><li>Propés</li><li>Gazes</li><li>Invólucros</li></ul>
-      </div>
-      <a class="link-arrow reveal reveal-d3" href="produtos.html#filtro=hospitalar">Ver produtos hospitalares <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-    </div>
-  </div>
-</section>
-
-<section id="farmacias" class="app-section">
-  <div class="wrap app-row">
-    <div class="app-row__media stage reveal">
-      <div class="media-float" data-tilt="5"><img src="assets/img/segmentos/farmacias.jpg" alt="Ambiente de atendimento e saúde" loading="lazy"></div>
-    </div>
-    <div class="app-row__body">
-      <span class="app-row__num reveal" aria-hidden="true">03</span>
-      <h2 class="reveal reveal-d1">Farmácias e revendas</h2>
-      <p class="lead reveal reveal-d2">Na prateleira, o produto precisa ser fácil de reconhecer e de recomprar. Embalagens pensadas para o consumidor final e um portfólio com giro para farmácias, redes e revendas.</p>
-      <div class="app-row__products reveal reveal-d2">
-        <small>Produtos indicados</small>
-        <ul><li>Máscaras</li><li>Gazes</li><li>Toucas</li><li>Propés</li></ul>
-      </div>
-      <a class="link-arrow reveal reveal-d3" href="produtos.html">Ver todo o catálogo <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-    </div>
-  </div>
-</section>
-
-<section id="veterinaria" class="app-section bg-soft">
-  <div class="wrap app-row app-row--rev">
-    <div class="app-row__media stage reveal">
-      <div class="media-float" data-tilt="5"><img src="assets/img/segmentos/veterinaria.jpg" alt="Atendimento veterinário" loading="lazy"></div>
-    </div>
-    <div class="app-row__body">
-      <span class="app-row__num reveal" aria-hidden="true">04</span>
-      <h2 class="reveal reveal-d1">Veterinária</h2>
-      <p class="lead reveal reveal-d2">Consultas, cirurgias e procedimentos em clínicas e hospitais veterinários pedem a mesma barreira de proteção da saúde humana. Descartáveis que acompanham a rotina de profissionais e distribuidores do canal veterinário.</p>
-      <div class="app-row__products reveal reveal-d2">
-        <small>Produtos indicados</small>
-        <ul><li>Aventais</li><li>Campos</li><li>Máscaras</li><li>Toucas</li><li>Gazes</li></ul>
-      </div>
-      <a class="link-arrow reveal reveal-d3" href="produtos.html#filtro=outras">Ver produtos <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-    </div>
-  </div>
-</section>
-
-<section id="alimenticia" class="app-section">
-  <div class="wrap app-row">
-    <div class="app-row__media stage reveal">
-      <div class="media-float" data-tilt="5"><img src="assets/img/segmentos/alimenticia.jpg" alt="Ambiente industrial" loading="lazy"></div>
-    </div>
-    <div class="app-row__body">
-      <span class="app-row__num reveal" aria-hidden="true">05</span>
-      <h2 class="reveal reveal-d1">Indústria alimentícia</h2>
-      <p class="lead reveal reveal-d2">Frigoríficos, abatedouros, laticínios e outras linhas de produção que precisam de higiene e controle o tempo todo. Descartáveis em volume para equipes grandes e turnos contínuos.</p>
-      <div class="app-row__products reveal reveal-d2">
-        <small>Produtos indicados</small>
-        <ul><li>Toucas</li><li>Aventais</li><li>Máscaras</li><li>Propés</li></ul>
-      </div>
-      <a class="link-arrow reveal reveal-d3" href="produtos.html#filtro=outras">Ver produtos <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-    </div>
-  </div>
-</section>
-
-<section id="laboratorios" class="app-section bg-soft">
-  <div class="wrap app-row app-row--rev">
-    <div class="app-row__media stage reveal">
-      <div class="media-float" data-tilt="5"><img src="assets/img/segmentos/laboratorios.jpg" alt="Ambiente laboratorial" loading="lazy"></div>
-    </div>
-    <div class="app-row__body">
-      <span class="app-row__num reveal" aria-hidden="true">06</span>
-      <h2 class="reveal reveal-d1">Laboratórios e indústrias</h2>
-      <p class="lead reveal reveal-d2">Ambientes técnicos em que uma contaminação compromete o resultado. Proteção para análises, manipulação e processos que exigem descartáveis em cada etapa.</p>
-      <div class="app-row__products reveal reveal-d2">
-        <small>Produtos indicados</small>
-        <ul><li>Aventais</li><li>Máscaras</li><li>Toucas</li><li>Propés</li></ul>
-      </div>
-      <a class="link-arrow reveal reveal-d3" href="produtos.html#filtro=outras">Ver produtos <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    <div class="apl-map reveal" data-map>
+      <table>
+        <thead><tr><th scope="col"><span class="sr-only">Produto</span></th>
+<th scope="col" data-col="odontologia"><span class="apl-map__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3c-2.2 0-4 1.8-4 4.5 0 2.5 1 4 1.6 6.2.5 2 .9 4.9 2.4 7.3.4.6 1.2.4 1.3-.3L9 16c.2-1 .9-1.6 3-1.6s2.8.6 3 1.6l.7 4.7c.1.7.9.9 1.3.3 1.5-2.4 1.9-5.3 2.4-7.3.6-2.2 1.6-3.7 1.6-6.2C21 4.8 19.2 3 17 3c-1.9 0-2.9 1-5 1S8.9 3 7 3z"/></svg></span><span>Odontologia</span></th>
+<th scope="col" data-col="hospitais"><span class="apl-map__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M5 21V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16M12 7v6M9 10h6"/></svg></span><span>Hospitais e clínicas</span></th>
+<th scope="col" data-col="farmacias"><span class="apl-map__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.5 20.5a5 5 0 0 1-7-7l10-10a5 5 0 0 1 7 7zM8.5 8.5l7 7"/></svg></span><span>Farmácias e revendas</span></th>
+<th scope="col" data-col="veterinaria"><span class="apl-map__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5a2 2 0 1 1-4 0 2 2 0 0 1 4 0zM17 5a2 2 0 1 1-4 0 2 2 0 0 1 4 0zM7 10.5a2 2 0 1 1-4 0 2 2 0 0 1 4 0zM21 10.5a2 2 0 1 1-4 0 2 2 0 0 1 4 0zM12 12c-3 0-6 4-6 6.5 0 2.5 2.5 3 6 2.2 3.5.8 6 .3 6-2.2C18 16 15 12 12 12z"/></svg></span><span>Veterinária</span></th>
+<th scope="col" data-col="alimenticia"><span class="apl-map__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 20h20M4 20V10l5 3V10l5 3V6l6 4v10M8 16h1M13 16h1"/></svg></span><span>Indústria alimentícia</span></th>
+<th scope="col" data-col="laboratorios"><span class="apl-map__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6L4 19a2 2 0 0 0 1.7 3h12.6a2 2 0 0 0 1.7-3L14 9V3M7 15h10"/></svg></span><span>Laboratórios e indústrias</span></th>
+</tr></thead>
+        <tbody>
+          <tr><th scope="row"><button type="button" data-open="kits"><img src="assets/img/produtos/kits.jpg" alt="" loading="lazy">Kits de paramentação</button></th>
+<td data-col="odontologia"><span class="apl-map__dot"><span class="sr-only">Indicado</span></span></td>
+<td data-col="hospitais"><span class="apl-map__dot"><span class="sr-only">Indicado</span></span></td>
+<td data-col="farmacias"><span class="apl-map__no"><span class="sr-only">Não indicado</span></span></td>
+<td data-col="veterinaria"><span class="apl-map__no"><span class="sr-only">Não indicado</span></span></td>
+<td data-col="alimenticia"><span class="apl-map__no"><span class="sr-only">Não indicado</span></span></td>
+<td data-col="laboratorios"><span class="apl-map__no"><span class="sr-only">Não indicado</span></span></td>
+</tr>
+          <tr><th scope="row"><button type="button" data-open="aventais"><img src="assets/img/produtos/aventais.jpg" alt="" loading="lazy">Aventais</button></th>
+<td data-col="odontologia"><span class="apl-map__dot"><span class="sr-only">Indicado</span></span></td>
+<td data-col="hospitais"><span class="apl-map__dot"><span class="sr-only">Indicado</span></span></td>
+<td data-col="farmacias"><span class="apl-map__no"><span class="sr-only">Não indicado</span></span></td>
+<td data-col="veterinaria"><span class="apl-map__dot"><span class="sr-only">Indicado</span></span></td>
+<td data-col="alimenticia"><span class="apl-map__dot"><span class="sr-only">Indicado</span></span></td>
+<td data-col="laboratorios"><span class="apl-map__dot"><span class="sr-only">Indicado</span></span></td>
+</tr>
+          <tr><th scope="row"><button type="button" data-open="mascaras"><img src="assets/img/produtos/mascaras.jpg" alt="" loading="lazy">Máscaras</button></th>
+<td data-col="odontologia"><span class="apl-map__dot"><span class="sr-only">Indicado</span></span></td>
+<td data-col="hospitais"><span class="apl-map__dot"><span class="sr-only">Indicado</span></span></td>
+<td data-col="farmacias"><span class="apl-map__dot"><span class="sr-only">Indicado</span></span></td>
+<td data-col="veterinaria"><span class="apl-map__dot"><span class="sr-only">Indicado</span></span></td>
+<td data-col="alimenticia"><span class="apl-map__dot"><span class="sr-only">Indicado</span></span></td>
+<td data-col="laboratorios"><span class="apl-map__dot"><span class="sr-only">Indicado</span></span></td>
+</tr>
+          <tr><th scope="row"><button type="button" data-open="toucas"><img src="assets/img/produtos/toucas.jpg" alt="" loading="lazy">Toucas</button></th>
+<td data-col="odontologia"><span class="apl-map__dot"><span class="sr-only">Indicado</span></span></td>
+<td data-col="hospitais"><span class="apl-map__dot"><span class="sr-only">Indicado</span></span></td>
+<td data-col="farmacias"><span class="apl-map__dot"><span class="sr-only">Indicado</span></span></td>
+<td data-col="veterinaria"><span class="apl-map__dot"><span class="sr-only">Indicado</span></span></td>
+<td data-col="alimenticia"><span class="apl-map__dot"><span class="sr-only">Indicado</span></span></td>
+<td data-col="laboratorios"><span class="apl-map__dot"><span class="sr-only">Indicado</span></span></td>
+</tr>
+          <tr><th scope="row"><button type="button" data-open="campos"><img src="assets/img/produtos/campos.jpg" alt="" loading="lazy">Campos</button></th>
+<td data-col="odontologia"><span class="apl-map__dot"><span class="sr-only">Indicado</span></span></td>
+<td data-col="hospitais"><span class="apl-map__dot"><span class="sr-only">Indicado</span></span></td>
+<td data-col="farmacias"><span class="apl-map__no"><span class="sr-only">Não indicado</span></span></td>
+<td data-col="veterinaria"><span class="apl-map__dot"><span class="sr-only">Indicado</span></span></td>
+<td data-col="alimenticia"><span class="apl-map__no"><span class="sr-only">Não indicado</span></span></td>
+<td data-col="laboratorios"><span class="apl-map__no"><span class="sr-only">Não indicado</span></span></td>
+</tr>
+          <tr><th scope="row"><button type="button" data-open="gazes"><img src="assets/img/produtos/gazes.jpg" alt="" loading="lazy">Gazes</button></th>
+<td data-col="odontologia"><span class="apl-map__dot"><span class="sr-only">Indicado</span></span></td>
+<td data-col="hospitais"><span class="apl-map__dot"><span class="sr-only">Indicado</span></span></td>
+<td data-col="farmacias"><span class="apl-map__dot"><span class="sr-only">Indicado</span></span></td>
+<td data-col="veterinaria"><span class="apl-map__dot"><span class="sr-only">Indicado</span></span></td>
+<td data-col="alimenticia"><span class="apl-map__no"><span class="sr-only">Não indicado</span></span></td>
+<td data-col="laboratorios"><span class="apl-map__no"><span class="sr-only">Não indicado</span></span></td>
+</tr>
+          <tr><th scope="row"><button type="button" data-open="involucros"><img src="assets/img/produtos/involucros.jpg" alt="" loading="lazy">Invólucros</button></th>
+<td data-col="odontologia"><span class="apl-map__dot"><span class="sr-only">Indicado</span></span></td>
+<td data-col="hospitais"><span class="apl-map__dot"><span class="sr-only">Indicado</span></span></td>
+<td data-col="farmacias"><span class="apl-map__no"><span class="sr-only">Não indicado</span></span></td>
+<td data-col="veterinaria"><span class="apl-map__no"><span class="sr-only">Não indicado</span></span></td>
+<td data-col="alimenticia"><span class="apl-map__no"><span class="sr-only">Não indicado</span></span></td>
+<td data-col="laboratorios"><span class="apl-map__no"><span class="sr-only">Não indicado</span></span></td>
+</tr>
+          <tr><th scope="row"><button type="button" data-open="propes"><img src="assets/img/produtos/propes.jpg" alt="" loading="lazy">Propés</button></th>
+<td data-col="odontologia"><span class="apl-map__no"><span class="sr-only">Não indicado</span></span></td>
+<td data-col="hospitais"><span class="apl-map__dot"><span class="sr-only">Indicado</span></span></td>
+<td data-col="farmacias"><span class="apl-map__dot"><span class="sr-only">Indicado</span></span></td>
+<td data-col="veterinaria"><span class="apl-map__no"><span class="sr-only">Não indicado</span></span></td>
+<td data-col="alimenticia"><span class="apl-map__dot"><span class="sr-only">Indicado</span></span></td>
+<td data-col="laboratorios"><span class="apl-map__dot"><span class="sr-only">Indicado</span></span></td>
+</tr>
+        </tbody>
+      </table>
     </div>
   </div>
 </section>
@@ -182,6 +347,113 @@
     </div>
   </div>
 </section>
+
+<dialog class="pdialog" data-pdialog aria-labelledby="pd-title">
+  <div class="pdialog__shell">
+    <button type="button" class="pdialog__close" data-pd-close aria-label="Fechar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+    <div class="pdialog__content" data-pd-content></div>
+    <div class="pdialog__foot">
+      <div class="pdialog__nav">
+        <button type="button" data-pd-prev aria-label="Produto anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button>
+        <span data-pd-count></span>
+        <button type="button" data-pd-next aria-label="Próximo produto"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+      </div>
+      <div class="pdialog__actions">
+        <a class="btn btn--ghost" data-pd-catalog href="produtos.html">Ver no catálogo</a>
+        <a class="btn btn--grad" href="contato.html#intencao=produto">Tenho interesse <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+    </div>
+  </div>
+</dialog>
+
+<template data-product="kits" data-link="produtos.html#filtro=odonto">
+  <div class="pd__media"><img src="assets/img/produtos/kits.jpg" alt="Kit de paramentação SP&lt; Protection"></div>
+  <div class="pd__body">
+    <span class="flag">Linha SP&lt; Protection</span>
+    <h3 id="pd-title">Kits de paramentação</h3>
+    <p class="pd__lead">Composições completas, reunidas em uma única embalagem, para diferentes procedimentos.</p>
+    <div class="pd__block"><small>Destaques</small><ul class="pd__list"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Itens combinados para cada tipo de procedimento</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Praticidade: tudo em uma única embalagem</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Destaque da linha odontológica</li></ul></div>
+    <div class="pd__block"><small>Versões</small><ul class="pd__chips"><li>Odontológicos</li><li>Hospitalares</li><li>Composições sob consulta</li></ul></div>
+    <div class="pd__block"><small>Indicado para</small><div class="pd__segs" data-pd-segs="odontologia hospitais"></div></div>
+  </div>
+</template>
+<template data-product="aventais" data-link="produto.html">
+  <div class="pd__media"><img src="assets/img/produtos/aventais.jpg" alt="Avental descartável SP&lt; Protection"></div>
+  <div class="pd__body">
+    <span class="flag">Linha SP&lt; Protection</span>
+    <h3 id="pd-title">Aventais</h3>
+    <p class="pd__lead">Aventais em TNT e SMS, estéreis e não estéreis, com opções de reforço para diferentes níveis de proteção.</p>
+    <div class="pd__block"><small>Destaques</small><ul class="pd__list"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>TNT em 20g, 30g, 40g e 50g</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Mangas longas com punho elástico</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Fechamento no pescoço e na cintura</li></ul></div>
+    <div class="pd__block"><small>Versões</small><ul class="pd__chips"><li>TNT</li><li>SMS</li><li>Estéreis</li><li>Com reforço</li></ul></div>
+    <div class="pd__block"><small>Indicado para</small><div class="pd__segs" data-pd-segs="odontologia hospitais veterinaria alimenticia laboratorios"></div></div>
+  </div>
+</template>
+<template data-product="mascaras" data-link="produtos.html">
+  <div class="pd__media"><img src="assets/img/produtos/mascaras.jpg" alt="Máscaras descartáveis SP&lt; Protection"></div>
+  <div class="pd__body">
+    <span class="flag">Linha SP&lt; Protection</span>
+    <h3 id="pd-title">Máscaras</h3>
+    <p class="pd__lead">Máscaras descartáveis e linha antiviral para diferentes aplicações e níveis de exigência.</p>
+    <div class="pd__block"><small>Destaques</small><ul class="pd__list"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Linha antiviral</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Produção em escala na nova unidade</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Apresentações em caixa e em pacote</li></ul></div>
+    <div class="pd__block"><small>Versões</small><ul class="pd__chips"><li>Descartáveis</li><li>Antiviral</li></ul></div>
+    <div class="pd__block"><small>Indicado para</small><div class="pd__segs" data-pd-segs="odontologia hospitais farmacias veterinaria alimenticia laboratorios"></div></div>
+  </div>
+</template>
+<template data-product="toucas" data-link="produtos.html">
+  <div class="pd__media"><img src="assets/img/produtos/toucas.jpg" alt="Toucas descartáveis SP&lt; Protection"></div>
+  <div class="pd__body">
+    <span class="flag">Linha SP&lt; Protection</span>
+    <h3 id="pd-title">Toucas</h3>
+    <p class="pd__lead">Toucas descartáveis para proteção e higiene em procedimentos e linhas de produção.</p>
+    <div class="pd__block"><small>Destaques</small><ul class="pd__list"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Elástico duplo para mais conforto</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Variações de cores e apresentação</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Uso em saúde e indústria</li></ul></div>
+    <div class="pd__block"><small>Versões</small><ul class="pd__chips"><li>Soft</li><li>Premium</li></ul></div>
+    <div class="pd__block"><small>Indicado para</small><div class="pd__segs" data-pd-segs="odontologia hospitais farmacias veterinaria alimenticia laboratorios"></div></div>
+  </div>
+</template>
+<template data-product="campos" data-link="produtos.html">
+  <div class="pd__media"><img src="assets/img/produtos/campos.jpg" alt="Campos descartáveis SP&lt; Protection"></div>
+  <div class="pd__body">
+    <span class="flag">Linha SP&lt; Protection</span>
+    <h3 id="pd-title">Campos</h3>
+    <p class="pd__lead">Campos de mesa, impermeáveis e fenestrados para preparar e proteger a área do procedimento.</p>
+    <div class="pd__block"><small>Destaques</small><ul class="pd__list"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Campos de mesa</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Opções impermeáveis</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Modelos fenestrados</li></ul></div>
+    <div class="pd__block"><small>Versões</small><ul class="pd__chips"><li>TNT</li><li>SMS</li></ul></div>
+    <div class="pd__block"><small>Indicado para</small><div class="pd__segs" data-pd-segs="odontologia hospitais veterinaria"></div></div>
+  </div>
+</template>
+<template data-product="gazes" data-link="produtos.html">
+  <div class="pd__media"><img src="assets/img/produtos/gazes.jpg" alt="Gazes SP&lt; Protection"></div>
+  <div class="pd__body">
+    <span class="flag">Linha SP&lt; Protection</span>
+    <h3 id="pd-title">Gazes</h3>
+    <p class="pd__lead">Compressas de gaze 100% algodão para curativos, limpeza e procedimentos.</p>
+    <div class="pd__block"><small>Destaques</small><ul class="pd__list"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>100% algodão</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Duas linhas de acabamento</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Uso clínico e hospitalar</li></ul></div>
+    <div class="pd__block"><small>Versões</small><ul class="pd__chips"><li>Soft</li><li>Premium</li></ul></div>
+    <div class="pd__block"><small>Indicado para</small><div class="pd__segs" data-pd-segs="odontologia hospitais farmacias veterinaria"></div></div>
+  </div>
+</template>
+<template data-product="involucros" data-link="produtos.html">
+  <div class="pd__media"><img src="assets/img/produtos/involucros.jpg" alt="Invólucros SP&lt; Protection"></div>
+  <div class="pd__body">
+    <span class="flag">Linha SP&lt; Protection</span>
+    <h3 id="pd-title">Invólucros</h3>
+    <p class="pd__lead">Proteção de materiais e instrumentais utilizados em procedimentos.</p>
+    <div class="pd__block"><small>Destaques</small><ul class="pd__list"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Protege materiais e instrumentais</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Organização do material de procedimento</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Uso em consultórios e hospitais</li></ul></div>
+    <div class="pd__block"><small>Versões</small><ul class="pd__chips"><li>Sob consulta</li></ul></div>
+    <div class="pd__block"><small>Indicado para</small><div class="pd__segs" data-pd-segs="odontologia hospitais"></div></div>
+  </div>
+</template>
+<template data-product="propes" data-link="produtos.html">
+  <div class="pd__media"><img src="assets/img/produtos/propes.jpg" alt="Propés descartáveis SP&lt; Protection"></div>
+  <div class="pd__body">
+    <span class="flag">Linha SP&lt; Protection</span>
+    <h3 id="pd-title">Propés</h3>
+    <p class="pd__lead">Propés descartáveis para controle de contaminação em áreas limpas, procedimentos e produção.</p>
+    <div class="pd__block"><small>Destaques</small><ul class="pd__list"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Controle de contaminação pelo calçado</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Uso em saúde, laboratórios e indústria</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Duas linhas de uso</li></ul></div>
+    <div class="pd__block"><small>Versões</small><ul class="pd__chips"><li>Soft</li><li>Premium</li></ul></div>
+    <div class="pd__block"><small>Indicado para</small><div class="pd__segs" data-pd-segs="hospitais farmacias alimenticia laboratorios"></div></div>
+  </div>
+</template>
 </main>
 
 <footer class="footer">
