@@ -251,6 +251,20 @@
     var bar = explorer.querySelector('.apl-tabs__inner');
     var navH = function () { return nav ? nav.getBoundingClientRect().height : 0; };
     var currentSeg = null;
+    var ink = null;
+    if (bar) {
+      ink = document.createElement('span');
+      ink.className = 'apl-tabs__ink';
+      ink.setAttribute('aria-hidden', 'true');
+      bar.insertBefore(ink, bar.firstChild);
+      bar.classList.add('has-ink');
+    }
+    var moveInk = function () {
+      var t = explorer.querySelector('[role="tab"][aria-selected="true"]');
+      if (!ink || !t) return;
+      ink.style.width = t.offsetWidth + 'px';
+      ink.style.transform = 'translateX(' + t.offsetLeft + 'px)';
+    };
     selectSeg = function (seg, opts) {
       opts = opts || {};
       var tab = explorer.querySelector('[role="tab"][data-seg="' + seg + '"]');
@@ -268,6 +282,7 @@
         }
       });
       currentSeg = seg;
+      moveInk();
       if (bar) bar.scrollTo({ left: tab.offsetLeft - (bar.clientWidth - tab.offsetWidth) / 2, behavior: reduceMotion ? 'auto' : 'smooth' });
       if (opts.focus) tab.focus();
       if (opts.hash && history.replaceState) history.replaceState(null, '', '#' + seg);
@@ -280,6 +295,13 @@
     var startTab = explorer.querySelector('[role="tab"][data-seg="' + fromHash + '"]');
     selectSeg(startTab ? fromHash : tabs[0].getAttribute('data-seg'));
     if (startTab) setTimeout(function () { selectSeg(fromHash, { scroll: true }); }, 60);
+    if (ink) {
+      /* liga a animação só depois da 1ª posição; reposiciona quando as fontes carregam ou a tela muda */
+      requestAnimationFrame(function () { requestAnimationFrame(function () { if (!reduceMotion) ink.classList.add('is-ready'); }); });
+      if (document.fonts && document.fonts.ready) document.fonts.ready.then(moveInk);
+      window.addEventListener('resize', moveInk);
+      window.addEventListener('load', moveInk);
+    }
     tabs.forEach(function (t, i) {
       t.addEventListener('click', function () { selectSeg(t.getAttribute('data-seg'), { hash: true }); });
       t.addEventListener('keydown', function (ev) {
