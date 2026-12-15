@@ -260,3 +260,29 @@ a.aside-box:hover{border-color:var(--cyan-500)}
   .newsletter-form{flex-direction:column;border-radius:var(--r-md)}
   .doc{flex-wrap:wrap}
 }
+
+/* ---------- Aplicações ---------- */
+.section-more{margin-top:34px;text-align:center}
+.app-index{position:relative;z-index:3;margin-top:-34px}
+.app-index__bar{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 8px;padding:12px 16px;border-radius:var(--r-lg);box-shadow:var(--shadow-md)}
+.app-index__bar a{position:relative;padding:10px 14px;font:700 14px var(--font-accent);color:var(--navy-900);text-decoration:none}
+.app-index__bar a::after{content:"";position:absolute;left:14px;right:14px;bottom:4px;height:2px;border-radius:2px;background:var(--grad-line);transform:scaleX(0);transition:transform .3s var(--ease)}
+.app-index__bar a:hover::after{transform:scaleX(1)}
+.app-section{padding-block:clamp(64px,9vw,112px)}
+.app-section[id]{scroll-margin-top:calc(var(--nav-h) + 12px)}
+.app-row{display:grid;grid-template-columns:1fr 1fr;gap:clamp(40px,6vw,96px);align-items:center}
+.app-row--rev .app-row__media{order:2}
+.app-row__media .media-float img{aspect-ratio:5/4}
+.app-row__num{display:block;font-family:var(--font-display);font-weight:700;font-size:52px;line-height:1;margin-bottom:10px;background:var(--grad-line);-webkit-background-clip:text;background-clip:text;color:transparent}
+.app-row__body h2{margin-bottom:18px}
+.app-row__products{margin:26px 0 24px}
+.app-row__products small{display:block;margin-bottom:10px;font:700 11.5px var(--font-accent);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.app-row__products ul{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:0;padding:0}
+.app-row__products li{padding:8px 14px;border-radius:var(--r-sm);border:1px solid var(--line);background:rgba(255,255,255,.7);font-size:14px;font-weight:500;color:var(--navy-900)}
+@media (max-width:900px){
+  .app-row{grid-template-columns:1fr}
+  .app-row--rev .app-row__media{order:0}
+  .app-index{margin-top:-24px}
+  .app-index__bar{justify-content:flex-start;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}
+  .app-index__bar a{white-space:nowrap}
+}

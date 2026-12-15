@@ -4,6 +4,9 @@
   var doc = document.documentElement;
   doc.classList.remove('no-js');
   var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var LANG = (doc.getAttribute('lang') || 'pt-BR').slice(0, 2);
+  var LOCALE = LANG === 'en' ? 'en-US' : LANG === 'es' ? 'es-ES' : 'pt-BR';
+  var EN = LANG === 'en';
 
   /* Navegação: fica sólida ao rolar (ou sempre, em páginas com hero claro) */
   var nav = document.querySelector('.nav');
@@ -72,14 +75,15 @@
   var counters = document.querySelectorAll('.stat__value, .impact__big, .prod b, .growth b');
   var parseNum = function (el) {
     var txt = el.textContent;
-    var m = txt.match(/\d[\d.]*(,\d+)?/);
+    /* pt/es: 6.500 e 57,3 · en: 6,500 e 57.3 */
+    var m = EN ? txt.match(/\d[\d,]*(\.\d+)?/) : txt.match(/\d[\d.]*(,\d+)?/);
     if (!m) return null;
     var dec = m[1] ? m[1].length - 1 : 0;
-    var value = parseFloat(m[0].replace(/\./g, '').replace(',', '.'));
+    var value = EN ? parseFloat(m[0].replace(/,/g, '')) : parseFloat(m[0].replace(/\./g, '').replace(',', '.'));
     return { pre: txt.slice(0, m.index), post: txt.slice(m.index + m[0].length), value: value, dec: dec, final: txt };
   };
   var fmt = function (n, dec) {
-    return n.toLocaleString('pt-BR', { minimumFractionDigits: dec, maximumFractionDigits: dec });
+    return n.toLocaleString(LOCALE, { minimumFractionDigits: dec, maximumFractionDigits: dec, useGrouping: n >= 10000 || LANG !== 'es' });
   };
   var runCounter = function (el) {
     var d = el._count;
@@ -200,10 +204,10 @@
     var panels = intentForm.querySelectorAll('[data-for]');
     var title = intentForm.querySelector('[data-intent-title]');
     var titles = {
-      produto: 'Conte qual produto você procura.',
-      parceria: 'Vamos conversar sobre parceria.',
-      outro: 'Como podemos ajudar?'
-    };
+      pt: { produto: 'Conte qual produto você procura.', parceria: 'Vamos conversar sobre parceria.', outro: 'Como podemos ajudar?' },
+      en: { produto: 'Tell us which product you are looking for.', parceria: 'Let’s talk about a partnership.', outro: 'How can we help?' },
+      es: { produto: 'Cuéntenos qué producto busca.', parceria: 'Hablemos de una alianza comercial.', outro: '¿Cómo podemos ayudarle?' }
+    }[LANG] || {};
     var setIntent = function (intent, scroll) {
       document.querySelectorAll('[data-intent]').forEach(function (c) {
         c.setAttribute('aria-pressed', c.getAttribute('data-intent') === intent ? 'true' : 'false');
@@ -237,6 +241,22 @@
       if (ok) { ok.hidden = false; ok.scrollIntoView({ behavior: 'smooth', block: 'center' }); }
     });
   }
+
+  /* Catálogo: abre já filtrado com produtos.html#filtro=odonto */
+  var filtro = (location.hash.match(/filtro=(\w+)/) || [])[1];
+  if (filtro) {
+    var fb = document.querySelector('[data-filters] [data-filter="' + filtro + '"]');
+    if (fb) fb.click();
+  }
+
+  /* Newsletter: confirmação visual (envio real pendente de integração) */
+  document.querySelectorAll('form[data-newsletter]').forEach(function (f) {
+    f.addEventListener('submit', function (ev) {
+      ev.preventDefault();
+      var b = f.querySelector('button');
+      if (b) b.textContent = f.getAttribute('data-done');
+    });
+  });
 
   /* Ano no rodapé */
   document.querySelectorAll('[data-year]').forEach(function (el) { el.textContent = new Date().getFullYear(); });

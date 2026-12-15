@@ -5,6 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Blog — SP&lt; Protection</title>
 <meta name="description" content="Conteúdos técnicos, tendências e conhecimento para distribuidores e profissionais da saúde.">
+<link rel="alternate" hreflang="pt-BR" href="blog.html">
+<link rel="alternate" hreflang="en" href="en/blog.html">
+<link rel="alternate" hreflang="es" href="es/blog.html">
 <link rel="preconnect" href="https://use.typekit.net" crossorigin>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -25,8 +28,10 @@
     <nav class="nav__menu" aria-label="Principal">
       <a href="empresa.html">A Empresa</a>
       <a href="produtos.html">Produtos</a>
+      <a href="aplicacoes.html">Aplicações</a>
       <a href="blog.html" aria-current="page">Blog</a>
       <a class="btn btn--grad" href="contato.html">Fale conosco</a>
+      <div class="lang" role="group" aria-label="Idioma"><a href="blog.html" hreflang="pt-BR" lang="pt-BR" aria-current="true">PT</a><a href="en/blog.html" hreflang="en" lang="en">EN</a><a href="es/blog.html" hreflang="es" lang="es">ES</a></div>
     </nav>
   </div>
 </header>
@@ -111,7 +116,7 @@
       <h2 class="reveal reveal-d1" style="margin-bottom:16px">Informação que acompanha o mercado.</h2>
       <p class="lead reveal reveal-d2">Novos conteúdos técnicos, novidades da SP&lt; Protection e informações relevantes para quem atua na distribuição de produtos para saúde.</p>
     </div>
-    <form class="newsletter-form glass--dark reveal reveal-d2" onsubmit="event.preventDefault();this.querySelector('button').textContent='Inscrição recebida ✓'">
+    <form class="newsletter-form glass--dark reveal reveal-d2" data-newsletter data-done="Inscrição recebida ✓">
       <label class="sr-only" for="nl-email">E-mail</label>
       <input id="nl-email" type="email" placeholder="Seu melhor e-mail" required>
       <button class="btn btn--grad" type="submit">Quero receber</button>
@@ -154,7 +159,7 @@
           <a href="#" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2zM4 6a2 2 0 1 0 0-4 2 2 0 0 0 0 4z"/></svg></a>
         </div>
       </div>
-      <div><h4>Navegação</h4><ul><li><a href="index.html">Início</a></li><li><a href="empresa.html">A Empresa</a></li><li><a href="produtos.html">Produtos</a></li><li><a href="blog.html">Blog</a></li><li><a href="contato.html">Fale conosco</a></li></ul></div>
+      <div><h4>Navegação</h4><ul><li><a href="index.html">Início</a></li><li><a href="empresa.html">A Empresa</a></li><li><a href="produtos.html">Produtos</a></li><li><a href="aplicacoes.html">Aplicações</a></li><li><a href="blog.html">Blog</a></li><li><a href="contato.html">Fale conosco</a></li></ul></div>
       <div><h4>Para parceiros</h4><ul><li><a href="contato.html#intencao=parceria">Seja um distribuidor</a></li><li><a href="contato.html#intencao=produto">Interesse em produto</a></li><li><a href="contato.html#intencao=outro">Outras solicitações</a></li></ul></div>
       <div><h4>Contato</h4><ul><li>Rua Francisco Neiro, 90-A<br>Parque Industrial I Abílio Peres Nunes<br>Mandaguari — PR</li><li><a href="https://wa.me/5544991788835">(44) 9 9178-8835</a></li><li><a href="mailto:sac@sprotection.com.br">sac@sprotection.com.br</a></li></ul></div>
     </div>
