@@ -69,3 +69,73 @@ Poucas palavras, 6 pelúcias. ✨ Siga @sicredidexis, conte o que você faria pa
 TÍTULO: 1 frase vale a Turma toda
 DESCRIÇÃO: Concurso cultural de Natal · até 21/12
 BOTÃO: Saiba mais
+
+==================================================================
+ESTÁTICO 4 · "A diferença entre esses dois Natais é uma frase" (antes × depois)
+Arquivos: estatico_antes_depois_(feed|stories)
+==================================================================
+
+TEXTO PRINCIPAL · VERSÃO A
+De um lado, a árvore vazia. Do outro, a Turma da Dexis inteira embaixo dela. 🎄
+A diferença entre esses dois Natais é uma frase.
+
+Siga @sicredidexis e responda: o que você faria para ganhar a coleção completa?
+A resposta mais criativa leva as 6 pelúcias: Tinha, Aplicadinho, Dindin, Maq, Card e Escudinho. 💚
+
+Participe até 21/12, é só clicar aqui embaixo.
+
+Participação gratuita. Menores de 18 anos participam por meio do responsável legal. Regulamento completo na página do concurso. Esta ação não é patrocinada nem administrada pelo Instagram/Meta.
+
+TEXTO PRINCIPAL · VERSÃO B (curta)
+Árvore vazia ou a Turma toda embaixo dela? ✨ Uma frase decide. Siga @sicredidexis e participe até 21/12!
+
+TÍTULO: Uma frase muda o seu Natal
+DESCRIÇÃO: Concurso cultural de Natal · até 21/12
+BOTÃO: Saiba mais
+
+==================================================================
+ESTÁTICO 5 · "A conta de Natal mais fácil do ano" (cupom)
+Arquivos: estatico_cupom_natal_(feed|stories)
+==================================================================
+
+TEXTO PRINCIPAL · VERSÃO A
+Seguir @sicredidexis: R$ 0,00.
+1 frase criativa: R$ 0,00.
+Você leva: 6 pelúcias da Turma da Dexis. 🧾💚
+
+Responda em uma frase: o que você faria para ganhar a coleção completa?
+A mais criativa leva Tinha, Aplicadinho, Dindin, Maq, Card e Escudinho.
+
+Participe até 21/12, é só clicar aqui embaixo.
+
+Participação gratuita. Menores de 18 anos participam por meio do responsável legal. Regulamento completo na página do concurso. Esta ação não é patrocinada nem administrada pelo Instagram/Meta.
+
+TEXTO PRINCIPAL · VERSÃO B (curta)
+Total da conta: R$ 0,00. Prêmio: a Turma toda. 🎄 Siga @sicredidexis, mande sua frase e participe até 21/12!
+
+TÍTULO: A conta de Natal mais fácil do ano
+DESCRIÇÃO: Participação gratuita · até 21/12
+BOTÃO: Saiba mais
+
+==================================================================
+ESTÁTICO 6 · "1 prazo + 1 frase = 6 pelúcias" (calendário)
+Arquivos: estatico_calendario_prazo_(feed|stories)
+==================================================================
+
+TEXTO PRINCIPAL · VERSÃO A
+Marca no calendário: 21/12 é o último dia para enviar sua frase. 📅
+E no dia 23 sai o resultado. ✨
+
+Siga @sicredidexis e responda em uma frase: o que você faria para ganhar a coleção completa?
+A mais criativa leva a Turma da Dexis inteira: Tinha, Aplicadinho, Dindin, Maq, Card e Escudinho. 💚
+
+Ainda dá tempo, é só clicar aqui embaixo.
+
+Participação gratuita. Menores de 18 anos participam por meio do responsável legal. Regulamento completo na página do concurso. Esta ação não é patrocinada nem administrada pelo Instagram/Meta.
+
+TEXTO PRINCIPAL · VERSÃO B (curta)
+1 prazo + 1 frase = 6 pelúcias. 🎄 Envie a sua até 21/12, às 23h59, e siga @sicredidexis!
+
+TÍTULO: Ainda dá tempo: até 21/12
+DESCRIÇÃO: Concurso cultural de Natal · resultado em 23/12
+BOTÃO: Saiba mais
