@@ -504,6 +504,60 @@
     });
   }
 
+  /* Aplicações: carrossel de fotos por segmento (ambiente -> detalhe) */
+  document.querySelectorAll('[data-car]').forEach(function (car) {
+    var slides = car.querySelectorAll('.apl-car__slide');
+    var caps = car.querySelectorAll('.apl-car__caps span');
+    var dotsBox = car.querySelector('.apl-car__dots');
+    var bar = car.querySelector('.apl-car__bar');
+    if (slides.length < 2) { if (bar) bar.querySelector('.apl-car__nav').hidden = true; return; }
+    var idx = 0, timer = null, visible = false, paused = false;
+    var dots = Array.prototype.map.call(slides, function (s, i) {
+      var b = document.createElement('button');
+      b.type = 'button';
+      b.setAttribute('aria-label', caps[i] ? caps[i].textContent : String(i + 1));
+      b.addEventListener('click', function () { go(i); restart(); });
+      dotsBox.appendChild(b);
+      return b;
+    });
+    var go = function (i) {
+      idx = (i + slides.length) % slides.length;
+      Array.prototype.forEach.call(slides, function (s, j) { s.classList.toggle('is-active', j === idx); });
+      Array.prototype.forEach.call(caps, function (c, j) { c.classList.toggle('is-active', j === idx); });
+      dots.forEach(function (d, j) { d.setAttribute('aria-current', j === idx ? 'true' : 'false'); });
+      var next = slides[(idx + 1) % slides.length];
+      if (next.loading === 'lazy') next.loading = 'eager';
+    };
+    var stop = function () { clearInterval(timer); timer = null; };
+    var restart = function () {
+      stop();
+      if (!reduceMotion && visible && !paused) timer = setInterval(function () { go(idx + 1); }, 5500);
+    };
+    car.querySelector('[data-car-prev]').addEventListener('click', function () { go(idx - 1); restart(); });
+    car.querySelector('[data-car-next]').addEventListener('click', function () { go(idx + 1); restart(); });
+    car.addEventListener('mouseenter', function () { paused = true; restart(); });
+    car.addEventListener('mouseleave', function () { paused = false; restart(); });
+    car.addEventListener('focusin', function () { paused = true; restart(); });
+    car.addEventListener('focusout', function () { paused = false; restart(); });
+    car.addEventListener('keydown', function (ev) {
+      if (ev.key === 'ArrowRight') { go(idx + 1); restart(); }
+      if (ev.key === 'ArrowLeft') { go(idx - 1); restart(); }
+    });
+    var shape = car.querySelector('.apl-row__shape');
+    var x0 = null;
+    shape.addEventListener('pointerdown', function (ev) { x0 = ev.clientX; });
+    shape.addEventListener('pointerup', function (ev) {
+      if (x0 === null) return;
+      var dx = ev.clientX - x0; x0 = null;
+      if (Math.abs(dx) > 40) { go(idx + (dx < 0 ? 1 : -1)); restart(); }
+    });
+    shape.addEventListener('pointercancel', function () { x0 = null; });
+    if ('IntersectionObserver' in window) {
+      new IntersectionObserver(function (es) { visible = es[0].isIntersecting; restart(); }, { threshold: 0.4 }).observe(car);
+    }
+    go(0);
+  });
+
   /* Catálogo: abre já filtrado com produtos.html#filtro=odonto */
   var filtro = (location.hash.match(/filtro=(\w+)/) || [])[1];
   if (filtro) {
